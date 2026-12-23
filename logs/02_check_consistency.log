@@ -1,0 +1,182 @@
+# numerical consistency audit from the result files; run inside this package
+# command: python check_consistency.py
+# exit code: 0
+
+PASS S24 main_records_external_baseline loss  (0.4024 vs 0.4024)
+PASS S24 gap_records_external_baseline loss  (0.0927 vs 0.0927)
+PASS S24 all_records_external_baseline loss  (0.3294 vs 0.3294)
+PASS S24 common timestamps are a subset of the main data set  (257829 <= 262356)
+PASS wet-state ratio 2024/2020 rounds to 3.3  (1.4454/0.4340 = 3.331)
+PASS ratio of medians 100 kW / central  (8.941)
+PASS fine grid reproduces s13 at low_R_continuous|80  (0.8989 vs 0.8989)
+PASS fine grid reproduces s13 at low_R_continuous|95  (0.7126 vs 0.7126)
+PASS fine grid reproduces s13 at TL_startup|1  (0.9125 vs 0.9125)
+PASS fine grid reproduces s13 at TL_startup|2  (0.4798 vs 0.4798)
+PASS ERA5 strict-holdout t_m selected on 2021-2023 only  (t_m = 12 h, holdout R2 = 0.592)
+PASS METAR strict-holdout t_m selected on 2021-2023 only  (t_m = 6 h, holdout R2 = 0.671)
+PASS Monte Carlo draws (conserving, beta-model) = 10,000
+INFO  deterministic sizes above 702 kWp (shown as 702* in Table 6): {'low_R_continuous|2024|2.0': 731.4777973919863}
+PASS benchmark wet: N_eff = 1/HHI and f_eff = N_eff/K  (N_eff 6.17, f_eff 0.441)
+PASS benchmark moisture: N_eff = 1/HHI and f_eff = N_eff/K  (N_eff 5.46, f_eff 0.390)
+PASS benchmark dry: N_eff = 1/HHI and f_eff = N_eff/K  (N_eff 8.88, f_eff 0.634)
+PASS benchmark minutes = (20+5)*factor - 25  (1.30 min)
+PASS benchmark HAC and block-bootstrap CIs exclude 1
+PASS fine grid TL_continuous: largest admissible re-derived from CSV  (point None, conservative None)
+PASS fine grid TL_startup: largest admissible re-derived from CSV  (point 6.0, conservative 6.0)
+PASS fine grid low_R_continuous: largest admissible re-derived from CSV  (point 474.0, conservative 474.0)
+PASS s18 V0 reproduces s16 at low_R_continuous|78  (0.9212)
+PASS s18 V0 reproduces s16 at low_R_continuous|79  (0.9124)
+PASS s18 V0 reproduces s16 at low_R_continuous|80  (0.8989)
+PASS s18 V0 reproduces s16 at TL_startup|1  (0.9125)
+PASS s18 V0 reproduces s16 at TL_startup|2  (0.4798)
+PASS s18 V0 reproduces s16 at TL_continuous|1  (0.7515)
+PASS s18c V0 baseline reproduces the s18 paired draws  (3.6e-15 pp)
+PASS s19 dew-gate multiplier 1.5 reproduces the main event-attributed loss
+PASS s19 published baseline refit reproduces P_b2 exactly
+PASS S28 b1|m=1.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b1|m=1.25: trip + dew-gated = total and % of actual consistent
+PASS S28 b1|m=1.5: trip + dew-gated = total and % of actual consistent
+PASS S28 b1|m=2.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b1|m=3.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b1|no_riso_condition: trip + dew-gated = total and % of actual consistent
+PASS S28 b2|m=1.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b2|m=1.25: trip + dew-gated = total and % of actual consistent
+PASS S28 b2|m=1.5: trip + dew-gated = total and % of actual consistent
+PASS S28 b2|m=2.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b2|m=3.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b2|no_riso_condition: trip + dew-gated = total and % of actual consistent
+PASS S28 b3|m=1.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b3|m=1.25: trip + dew-gated = total and % of actual consistent
+PASS S28 b3|m=1.5: trip + dew-gated = total and % of actual consistent
+PASS S28 b3|m=2.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b3|m=3.0: trip + dew-gated = total and % of actual consistent
+PASS S28 b3|no_riso_condition: trip + dew-gated = total and % of actual consistent
+PASS S28 refit as_published: trip + dew-gated = total and % of actual consistent
+PASS S28 refit no_warning_records: trip + dew-gated = total and % of actual consistent
+PASS S28 refit no_days_with_events: trip + dew-gated = total and % of actual consistent
+PASS S28 refit no_warning_no_event_days: trip + dew-gated = total and % of actual consistent
+PASS S28 refit no_top1pct_power: trip + dew-gated = total and % of actual consistent
+PASS S28 dew-gated loss does not decrease with the multiplier, and the no-R_iso variant is the largest
+PASS S28 refit no_warning_records: fallback share â‰¤ 10% of the event loss; on own-fit days variant within 0.01 pp of main  (fallback 4.7%)
+PASS S28 refit no_days_with_events: fallback share â‰¤ 10% of the event loss; on own-fit days variant within 0.01 pp of main  (fallback 7.0%)
+PASS S28 refit no_warning_no_event_days: fallback share â‰¤ 10% of the event loss; on own-fit days variant within 0.01 pp of main  (fallback 8.1%)
+PASS S28 refit no_top1pct_power: fallback share â‰¤ 10% of the event loss; on own-fit days variant within 0.01 pp of main  (fallback 0.0%)
+PASS S28 refit as_published: own-fit + running-median + fallback shares = 100% and each within [0, 1]  (83.5 / 16.5 / 0.0)
+PASS S28 refit no_warning_records: own-fit + running-median + fallback shares = 100% and each within [0, 1]  (56.5 / 38.8 / 4.7)
+PASS S28 refit no_days_with_events: own-fit + running-median + fallback shares = 100% and each within [0, 1]  (11.7 / 81.3 / 7.0)
+PASS S28 refit no_warning_no_event_days: own-fit + running-median + fallback shares = 100% and each within [0, 1]  (10.9 / 81.0 / 8.1)
+PASS S28 refit no_top1pct_power: own-fit + running-median + fallback shares = 100% and each within [0, 1]  (83.5 / 16.5 / 0.0)
+PASS s12b low_R_continuous target 0.5%: whole-string limit 510 kWp â‰¤ continuous 514.8 kWp and next string fails
+PASS s12b low_R_continuous target 1.0%: whole-string limit 594 kWp â‰¤ continuous 596.4 kWp and next string fails
+PASS s12b low_R_continuous target 2.0%: whole-string limit 702 kWp â‰¤ continuous 731.5 kWp and next string fails
+PASS s12b TL_startup target 0.5%: whole-string limit 18 kWp â‰¤ continuous 19.7 kWp and next string fails
+PASS s12b TL_startup target 1.0%: whole-string limit 24 kWp â‰¤ continuous 24.6 kWp and next string fails
+PASS s12b TL_startup target 2.0%: whole-string limit 30 kWp â‰¤ continuous 30.5 kWp and next string fails
+PASS s12b TL_continuous target 0.5%: whole-string limit 12 kWp â‰¤ continuous 15.6 kWp and next string fails
+PASS s12b TL_continuous target 1.0%: whole-string limit 12 kWp â‰¤ continuous 17.9 kWp and next string fails
+PASS s12b TL_continuous target 2.0%: whole-string limit 18 kWp â‰¤ continuous 21.7 kWp and next string fails
+PASS S29 static simulator without hysteresis equals L0 (ratio 1 at all tolerances)
+PASS S29 all: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2021: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2022: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2023: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2024: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 wet: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 dry: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2021|wet: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2022|wet: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2023|wet: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2024|wet: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2021|dry: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2022|dry: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2023|dry: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S29 2024|dry: L0 non-increasing in tau and tau(1%) <= tau(0.1%)
+PASS S30 ERA5 forward_2024: dR2(M2-M1) equals R2 difference and lies in its CI
+PASS S30 ERA5 loyo: dR2(M2-M1) equals R2 difference and lies in its CI
+PASS S30 METAR forward_2024: dR2(M2-M1) equals R2 difference and lies in its CI
+PASS S30 METAR loyo: dR2(M2-M1) equals R2 difference and lies in its CI
+PASS S31 b1: bias inside its event-date CI; pooled bias of the step correction equals the window bias
+PASS S31 b1: uncorrected event loss equals availability.json
+PASS S31 b1 pooled: adjusted loss below unadjusted, inside its CI
+PASS S31 b1 kind: adjusted loss below unadjusted, inside its CI
+PASS S31 b1 kind_x_start: adjusted loss below unadjusted, inside its CI
+PASS S31 b1: pooled step-level adjustment <= simple ratio loss/(1+b) (b > 0; equality only if P_ac = 0 on all event records)
+PASS S31 b2: bias inside its event-date CI; pooled bias of the step correction equals the window bias
+PASS S31 b2: uncorrected event loss equals availability.json
+PASS S31 b2 pooled: adjusted loss below unadjusted, inside its CI
+PASS S31 b2 kind: adjusted loss below unadjusted, inside its CI
+PASS S31 b2 kind_x_start: adjusted loss below unadjusted, inside its CI
+PASS S31 b2: pooled step-level adjustment <= simple ratio loss/(1+b) (b > 0; equality only if P_ac = 0 on all event records)
+PASS S31 b3: bias inside its event-date CI; pooled bias of the step correction equals the window bias
+PASS S31 b3: uncorrected event loss equals availability.json
+PASS S31 b3 pooled: adjusted loss below unadjusted, inside its CI
+PASS S31 b3 kind: adjusted loss below unadjusted, inside its CI
+PASS S31 b3 kind_x_start: adjusted loss below unadjusted, inside its CI
+PASS S31 b3: pooled step-level adjustment <= simple ratio loss/(1+b) (b > 0; equality only if P_ac = 0 on all event records)
+PASS S31 window counts: matched <= found; cells partition the matched windows
+PASS S32 MC reversal: bin counts sum to 10,000 and the simulated blocks are whole strings
+PASS S29 common-season tolerance rises from 2021 to 2024 (energy-weighted and equal-month)
+PASS S32 central loss of the regime map equals the conserving uniform central loss (Table S14)
+PASS S33 identical dry/wet weights reproduce the one-component model
+PASS S34 held-out design reproduces the s13 2024 sizing curve  (3.6e-15)
+PASS S34 10,000-draw held-out test reproduces the 1,000-draw test (float32 month numerators)  (1.9e-07)
+PASS S34 shared [2021, 2022, 2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 shared [2021, 2022, 2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 shared [2021, 2022, 2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 shared [2021, 2022, 2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 shared [2021, 2022]->[2023] low_R_continuous point: selection and test P consistent
+PASS S34 shared [2021, 2022]->[2023] low_R_continuous conservative: selection and test P consistent
+PASS S34 shared [2021, 2022]->[2023] TL_startup point: selection and test P consistent
+PASS S34 shared [2021, 2022]->[2023] TL_startup conservative: selection and test P consistent
+PASS S34 shared [2021, 2022]->[2023] TL_continuous point: selection and test P consistent
+PASS S34 shared [2022, 2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 shared [2022, 2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 shared [2022, 2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 shared [2022, 2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 shared [2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 shared [2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 shared [2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 shared [2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 independent [2021, 2022, 2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 independent [2021, 2022, 2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 extended [2021, 2022, 2023]->[2024]: values from s20d and the size fails in the test year (as stated)  (696 kWp p 0.544)
+PASS S34 independent [2021, 2022, 2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 independent [2021, 2022, 2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 independent [2021, 2022]->[2023] low_R_continuous point: selection and test P consistent
+PASS S34 independent [2021, 2022]->[2023] low_R_continuous conservative: selection and test P consistent
+PASS S34 extended [2021, 2022]->[2023]: values from s20d and the size fails in the test year (as stated)  (696 kWp p 0.645)
+PASS S34 independent [2021, 2022]->[2023] TL_startup point: selection and test P consistent
+PASS S34 independent [2021, 2022]->[2023] TL_startup conservative: selection and test P consistent
+PASS S34 independent [2021, 2022]->[2023] TL_continuous point: selection and test P consistent
+PASS S34 independent [2022, 2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 independent [2022, 2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 extended [2022, 2023]->[2024]: values from s20d and the size fails in the test year (as stated)  (624 kWp p 0.619)
+PASS S34 independent [2022, 2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 independent [2022, 2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 independent [2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 independent [2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 extended [2023]->[2024]: values from s20d and the size fails in the test year (as stated)  (546 kWp p 0.751)
+PASS S34 independent [2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 independent [2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 common [2021, 2022, 2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 common [2021, 2022, 2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 common [2021, 2022, 2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 common [2021, 2022, 2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 common [2021, 2022, 2023]->[2024] TL_continuous point: selection and test P consistent
+PASS S34 common [2021, 2022, 2023]->[2024] TL_continuous conservative: selection and test P consistent
+PASS S34 common [2021, 2022]->[2023] low_R_continuous point: selection and test P consistent
+PASS S34 common [2021, 2022]->[2023] low_R_continuous conservative: selection and test P consistent
+PASS S34 common [2021, 2022]->[2023] TL_startup point: selection and test P consistent
+PASS S34 common [2021, 2022]->[2023] TL_startup conservative: selection and test P consistent
+PASS S34 common [2021, 2022]->[2023] TL_continuous point: selection and test P consistent
+PASS S34 common [2021, 2022]->[2023] TL_continuous conservative: selection and test P consistent
+PASS S34 common [2022, 2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 common [2022, 2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 common [2022, 2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 common [2022, 2023]->[2024] TL_startup conservative: selection and test P consistent
+PASS S34 common [2023]->[2024] low_R_continuous point: selection and test P consistent
+PASS S34 common [2023]->[2024] low_R_continuous conservative: selection and test P consistent
+PASS S34 common [2023]->[2024] TL_startup point: selection and test P consistent
+PASS S34 common [2023]->[2024] TL_startup conservative: selection and test P consistent
+
+0 failure(s)

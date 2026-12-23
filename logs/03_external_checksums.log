@@ -1,0 +1,9 @@
+# SHA-256 verification of the bundled external data
+# command: python -I s17_download_benchmark.py --verify
+# exit code: 0
+
+OK   plos_flood/s001.xlsx sha256 2d9aa8dd32b4873fc5dad441d7129d2ed70200b35758762186a8e6924b379b82
+OK   plos_flood/s002.xlsx sha256 b61506dada9c0ee29df8e26438a6668268bc5735ea43332b50546f1cb34e18c3
+OK   romania/repo.zip commit e14509a8c7f8d12a63afbedb052a8f6caa8c98fa
+all verified
+

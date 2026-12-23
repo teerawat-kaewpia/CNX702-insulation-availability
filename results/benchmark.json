@@ -1,0 +1,381 @@
+{
+ "plos_flood": {
+  "n_modules": 14,
+  "share_wet_lower": 1.0,
+  "MAR_median": 2.85,
+  "MAR_range": [
+   1.3333333333333333,
+   22.5
+  ],
+  "log10_MAR_median": 0.4515449934959718,
+  "R_dry_median_MOhm": 60.0,
+  "R_wet_median_MOhm": 22.5,
+  "G_wet_max_over_min": 30.0,
+  "G_dry_max_over_min": 8.0,
+  "alpha_wet": {
+   "alpha": 0.6074292409751918,
+   "max_share": 0.2094826817745115,
+   "top3_share": 0.6284480453235345
+  },
+  "alpha_wet_ci90": [
+   0.2995418405625191,
+   1.3064200880478813
+  ],
+  "alpha_moisture": {
+   "alpha": 0.479527289975147,
+   "max_share": 0.2342313554109397,
+   "top3_share": 0.675457862115268
+  },
+  "alpha_moisture_ci90": [
+   0.20916404574620037,
+   1.1167629415879408
+  ],
+  "alpha_dry": {
+   "alpha": 1.4245270164029427,
+   "max_share": 0.19208781157100388,
+   "top3_share": 0.4802195289275097
+  },
+  "spearman_dry_wet": 0.8144464554258294,
+  "concentration": {
+   "wet": {
+    "K": 14,
+    "HHI": 0.1621529030300876,
+    "HHI_norm": 0.09770312634009433,
+    "N_eff": 6.167018790989202,
+    "f_eff": 0.4405013422135144
+   },
+   "moisture": {
+    "K": 14,
+    "HHI": 0.18321415281050524,
+    "HHI_norm": 0.12038447225746718,
+    "N_eff": 5.458093627921202,
+    "f_eff": 0.38986383056580015
+   },
+   "dry": {
+    "K": 14,
+    "HHI": 0.11259885869096004,
+    "HHI_norm": 0.0443372324364185,
+    "N_eff": 8.88108468971795,
+    "f_eff": 0.6343631921227108
+   }
+  },
+  "concentration_ci90": {
+   "wet": [
+    0.3028820028690028,
+    0.6110618001930014
+   ],
+   "moisture": [
+    0.2376272314539374,
+    0.5790574571969304
+   ]
+  },
+  "prior_f_eff_from_EHHI_K117": {
+   "0.1": 0.09867909867909867,
+   "0.3": 0.23734385272846814,
+   "1": 0.5042735042735043,
+   "3": 0.7521367521367521,
+   "10": 0.9098679098679099,
+   "100": 0.9901836337479902
+  },
+  "prior_E_f_eff_K117_mc": {
+   "0.1": 0.1063206926315765,
+   "0.3": 0.24563149030226947,
+   "1": 0.5076807672105704,
+   "3": 0.7528106304465585,
+   "10": 0.9097936564217283,
+   "100": 0.990157652114827
+  },
+  "selection_note": "the 14 modules were selected to span the observed dry-resistance range of 716 tested modules, not sampled randomly",
+  "source": "Supporting data S2 (data of Fig 9), PLOS ONE 17(9): e0274839, 2022, doi 10.1371/journal.pone.0274839"
+ },
+ "romania_startup": {
+  "n_days": {
+   "site_a": 532,
+   "site_b": 389
+  },
+  "ins_days": {
+   "site_a": 29,
+   "site_b": 23
+  },
+  "delay_median_min": {
+   "site_a": 20.0,
+   "site_b": 20.0
+  },
+  "by_tau": {
+   "1": {
+    "delay_coef_per10pct": 0.039999062713096126,
+    "delay_p": 9.717705289606621e-06,
+    "delay_factor_per10pct": 1.0408097986545373,
+    "cross_site": {
+     "site_a->site_b": {
+      "r2_with_rh": 0.12786846853143574,
+      "r2_controls_only": 0.11115686726589102,
+      "ins_auc": 0.4131622713233547
+     },
+     "site_b->site_a": {
+      "r2_with_rh": 0.17639944561367993,
+      "r2_controls_only": 0.15438159486579262,
+      "ins_auc": 0.4522520052101186
+     }
+    },
+    "ins_OR_per10pct": 1.0577647597663413,
+    "ins_p": 0.6372488195543788
+   },
+   "3": {
+    "delay_coef_per10pct": 0.04249318309304091,
+    "delay_p": 4.075813088683086e-06,
+    "delay_factor_per10pct": 1.043408943527746,
+    "cross_site": {
+     "site_a->site_b": {
+      "r2_with_rh": 0.12525642006708126,
+      "r2_controls_only": 0.11115686726589102,
+      "ins_auc": 0.41244951294844384
+     },
+     "site_b->site_a": {
+      "r2_with_rh": 0.17858331727108445,
+      "r2_controls_only": 0.15438159486579262,
+      "ins_auc": 0.45300610132309593
+     }
+    },
+    "ins_OR_per10pct": 1.0661070107467665,
+    "ins_p": 0.59899721900214
+   },
+   "6": {
+    "delay_coef_per10pct": 0.045778411988172056,
+    "delay_p": 1.1106778651457723e-06,
+    "delay_factor_per10pct": 1.0468424175244084,
+    "cross_site": {
+     "site_a->site_b": {
+      "r2_with_rh": 0.1256862494535086,
+      "r2_controls_only": 0.11115686726589102,
+      "ins_auc": 0.42611071513423615
+     },
+     "site_b->site_a": {
+      "r2_with_rh": 0.1812735859738187,
+      "r2_controls_only": 0.15438159486579262,
+      "ins_auc": 0.4421745389730582
+     }
+    },
+    "ins_OR_per10pct": 1.0756871715841074,
+    "ins_p": 0.5544921607199083
+   },
+   "12": {
+    "delay_coef_per10pct": 0.05067266855381612,
+    "delay_p": 2.43830732951084e-07,
+    "delay_factor_per10pct": 1.0519784912785712,
+    "cross_site": {
+     "site_a->site_b": {
+      "r2_with_rh": 0.1268210986002778,
+      "r2_controls_only": 0.11115686726589102,
+      "ins_auc": 0.4332382988833452
+     },
+     "site_b->site_a": {
+      "r2_with_rh": 0.1843948346937967,
+      "r2_controls_only": 0.15438159486579262,
+      "ins_auc": 0.4447110440803455
+     }
+    },
+    "ins_OR_per10pct": 1.0909940109307654,
+    "ins_p": 0.49767718478213563
+   },
+   "24": {
+    "delay_coef_per10pct": 0.0552756013546293,
+    "delay_p": 2.2257462310531198e-07,
+    "delay_factor_per10pct": 1.056831838829162,
+    "cross_site": {
+     "site_a->site_b": {
+      "r2_with_rh": 0.12644113091839004,
+      "r2_controls_only": 0.11115686726589102,
+      "ins_auc": 0.43133760988358283
+     },
+     "site_b->site_a": {
+      "r2_with_rh": 0.18457155635221079,
+      "r2_controls_only": 0.15438159486579262,
+      "ins_auc": 0.45903887022691436
+     }
+    },
+    "ins_OR_per10pct": 1.104764345487078,
+    "ins_p": 0.4758036145744864
+   },
+   "48": {
+    "delay_coef_per10pct": 0.058452608491493224,
+    "delay_p": 1.2593142729759362e-06,
+    "delay_factor_per10pct": 1.060194740275951,
+    "cross_site": {
+     "site_a->site_b": {
+      "r2_with_rh": 0.1262195385748095,
+      "r2_controls_only": 0.11115686726589102,
+      "ins_auc": 0.42801140413399863
+     },
+     "site_b->site_a": {
+      "r2_with_rh": 0.180823979706633,
+      "r2_controls_only": 0.15438159486579262,
+      "ins_auc": 0.4652087475149105
+     }
+    },
+    "ins_OR_per10pct": 1.1257239550779026,
+    "ins_p": 0.45464675290865497
+   }
+  },
+  "best_tau_delay": 24,
+  "cross_site_note": "strict zero-shot transfer: the model fitted at the training site, intercept included, predicts the test site without any test-site adaptation",
+  "temporal_dependence": {
+   "1": {
+    "hac_p": 8.678401586371843e-06,
+    "hac_ci95_factor": [
+     1.022624964014747,
+     1.0593180052268671
+    ],
+    "per_site_hac": {
+     "site_a": {
+      "factor": 1.0439353129523519,
+      "p": 0.0003546314554950012
+     },
+     "site_b": {
+      "factor": 1.0331301720382022,
+      "p": 0.008911652033568999
+     }
+    }
+   },
+   "3": {
+    "hac_p": 4.677475460600207e-06,
+    "hac_ci95_factor": [
+     1.024601467132725,
+     1.062561647974547
+    ],
+    "per_site_hac": {
+     "site_a": {
+      "factor": 1.0490697753942835,
+      "p": 0.00010279284895234914
+     },
+     "site_b": {
+      "factor": 1.0315820384606376,
+      "p": 0.016723188123706406
+     }
+    }
+   },
+   "6": {
+    "hac_p": 1.61034042618515e-06,
+    "hac_ci95_factor": [
+     1.027444177852204,
+     1.0666068977286938
+    ],
+    "per_site_hac": {
+     "site_a": {
+      "factor": 1.0534808696412343,
+      "p": 5.5173676352033064e-05
+     },
+     "site_b": {
+      "factor": 1.0335047375870865,
+      "p": 0.012070851843608676
+     }
+    }
+   },
+   "12": {
+    "hac_p": 4.23024095655061e-07,
+    "hac_ci95_factor": [
+     1.031524970058662,
+     1.0728375737233045
+    ],
+    "per_site_hac": {
+     "site_a": {
+      "factor": 1.059378859771684,
+      "p": 4.1946911846092205e-05
+     },
+     "site_b": {
+      "factor": 1.0374637295836637,
+      "p": 0.005471212093842068
+     }
+    },
+    "block_bootstrap": {
+     "block_days": 14,
+     "n_boot": 2000,
+     "ci95_factor": [
+      1.0298977861038048,
+      1.0718149340268108
+     ],
+     "share_coef_le0": 0.0
+    },
+    "effect_minutes_at_20min": 1.2994622819642814,
+    "effect_minutes_ci95_hac": [
+     0.7881242514665487,
+     1.8209393430826104
+    ],
+    "effect_minutes_ci95_block": [
+     0.7474446525951208,
+     1.7953733506702712
+    ],
+    "block_span_days": {
+     "median": 14.0,
+     "share_exactly_14": 0.9273743016759777,
+     "q95": 16.0,
+     "max": 20
+    }
+   },
+   "24": {
+    "hac_p": 5.736496323379578e-07,
+    "hac_ci95_factor": [
+     1.0341785694855223,
+     1.0799813190082388
+    ],
+    "per_site_hac": {
+     "site_a": {
+      "factor": 1.0645677966759806,
+      "p": 7.656889633706887e-05
+     },
+     "site_b": {
+      "factor": 1.041715333829184,
+      "p": 0.005868547239162411
+     }
+    }
+   },
+   "48": {
+    "hac_p": 4.214495650805339e-06,
+    "hac_ci95_factor": [
+     1.0341191018885347,
+     1.0869278840861658
+    ],
+    "per_site_hac": {
+     "site_a": {
+      "factor": 1.0665667742370428,
+      "p": 0.00034500891657454635
+     },
+     "site_b": {
+      "factor": 1.0474673208840442,
+      "p": 0.010934919965193898
+     }
+    }
+   }
+  },
+  "sunrise_reference": {
+   "n": 921,
+   "factor": 1.050580584433899,
+   "hac_p": 1.1806783468068031e-06,
+   "hac_ci95_factor": [
+    1.0298766018294432,
+    1.0717007867047923
+   ],
+   "sunrise_local_h_range": [
+    5.0,
+    7.0
+   ],
+   "ins_auc_within": 0.5530229264406479
+  },
+  "clock": "5-min status: local clock time including daylight saving (EET/EEST); hourly weather: UTC and local. The humidity memory is computed on the UTC hourly series and read at local times.",
+  "clock_audit": {
+   "site_a": {
+    "utc_hours": 13031,
+    "utc_hours_missing": 0,
+    "duplicated_local_hours": 1,
+    "local_hours_skipped": 2
+   },
+   "site_b": {
+    "utc_hours": 9504,
+    "utc_hours_missing": 0,
+    "duplicated_local_hours": 1,
+    "local_hours_skipped": 1
+   }
+  },
+  "source": "Two-Site Solar PV Inverter & Weather Dataset (Romania), Linca, Rebedea, Ruseti, Dascalu, v1.0.0, 2026, CC-BY-4.0, https://github.com/upb-nlp/PV-Generation-Dataset"
+ }
+}

@@ -1,0 +1,15 @@
+# independent verification of the protection-logic variants V0-V5 and of the paired draws; run by the authors with the plant records
+# command: python tests\verify_s18_variants.py
+# exit code: 0
+
+PASS A: sim_core and sys_num_core equal the reference simulator in all 180 variant/case/mode/delay combinations
+   V1_carry_over_midnight: records changed vs V0 over the cases with d = 6, 12: 448
+   V2_requalify_during_delay: records changed vs V0 over the cases with d = 6, 12: 10,547
+   V3_time_based_delay: records changed vs V0 over the cases with d = 6, 12: 1,099
+   V4_reset_after_30min_gap: records changed vs V0 over the cases with d = 6, 12: 61,549
+PASS B: draws [0, 1, 5095, 6300, 9999] recomputed from their seeds equal s18_paired_mc.csv for all variants  [max |diff| 3.55e-15 pp]
+PASS C: medians, paired differences and ratios in simulator_checks.json equal those recomputed from the CSV  [max |diff| 3.6e-15]
+PASS D: V6 baseline equals the s18 V0 draws, and its JSON summary equals that recomputed from s18c_paired_mc.csv  [baseline |diff| 0.0e+00; summary |diff| 1.1e-16; n 10000]
+PASS D: V6 kernel equals the reference simulator (100 kW block, start-up mode, d = 6)
+verify_s18_variants: all checks passed
+

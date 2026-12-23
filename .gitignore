@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+work/
+figures/
+manuscript/
+code/paths_local.json
+external_raw/metar/
+external_raw/power/

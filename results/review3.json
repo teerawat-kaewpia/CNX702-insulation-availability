@@ -1,0 +1,307 @@
+{
+ "grounding": {
+  "n_csv_files": 1441,
+  "records_with_gfdi_channel_by_year": {
+   "2017": 17564,
+   "2018": 74896,
+   "2019": 32241
+  },
+  "DInGfdi_values": {
+   "On": 92458,
+   "2": 32243
+  },
+  "IsoSmidSwI_values": {
+   "0": 124701
+  },
+  "n_operating_minutes_2024": 209932,
+  "share_min_abs_pole_to_earth_lt_20V": 0.0,
+  "share_min_abs_pole_to_earth_lt_5pct_Vpv": 0.0,
+  "s_star_quantiles": {
+   "0.001": 0.24551368862204898,
+   "0.01": 0.28361549392398616,
+   "0.5": 0.4675645494957379,
+   "0.99": 0.519567657040131,
+   "0.999": 0.5548922319788838
+  },
+  "VnegPE_median": -286.7,
+  "VposPE_median": 335.8
+ },
+ "energy_by_year": {
+  "years": {
+   "2020": {
+    "days": 14,
+    "E_MWh": 31.78656666666667,
+    "trip_kWh": 0.0,
+    "gate_kWh": 0.0,
+    "pct_by_baseline": {
+     "b1": 0.0,
+     "b2": 0.0,
+     "b3": 0.0
+    },
+    "time_tripped_pct": 0.0,
+    "first_day": "2020-12-18"
+   },
+   "2021": {
+    "days": 357,
+    "E_MWh": 474.58485749999994,
+    "trip_kWh": 68.63217156645824,
+    "gate_kWh": 403.8388274834604,
+    "pct_by_baseline": {
+     "b1": 0.10407006349230563,
+     "b2": 0.09955458788524846,
+     "b3": 0.11066293661375207
+    },
+    "time_tripped_pct": 0.07190317039719844,
+    "first_day": "2021-01-01"
+   },
+   "2022": {
+    "days": 243,
+    "E_MWh": 361.62590416666666,
+    "trip_kWh": 227.52643007555886,
+    "gate_kWh": 86.31314932987051,
+    "pct_by_baseline": {
+     "b1": 0.10344488638283858,
+     "b2": 0.0867857019614354,
+     "b3": 0.10772192402433069
+    },
+    "time_tripped_pct": 0.2112814465408805,
+    "first_day": "2022-01-01"
+   },
+   "2023": {
+    "days": 173,
+    "E_MWh": 288.3653266666667,
+    "trip_kWh": 1898.731287086432,
+    "gate_kWh": 141.9776452341254,
+    "pct_by_baseline": {
+     "b1": 0.8223806970812091,
+     "b2": 0.7076817993029711,
+     "b3": 0.7981207029639747
+    },
+    "time_tripped_pct": 1.8297656577235952,
+    "first_day": "2023-01-17"
+   },
+   "2024": {
+    "days": 290,
+    "E_MWh": 428.98187375,
+    "trip_kWh": 851.5343463274853,
+    "gate_kWh": 117.88510446290252,
+    "pct_by_baseline": {
+     "b1": 0.25783366418602666,
+     "b2": 0.22598144819408889,
+     "b3": 0.2483213205540125
+    },
+    "time_tripped_pct": 0.6579543835563212,
+    "first_day": "2024-01-01"
+   }
+  },
+  "total_17Dec2020_2024": {
+   "days": 1077,
+   "E_MWh": 1585.3445287499999,
+   "trip_kWh": 3046.4242350559343,
+   "gate_kWh": 750.0147265103587
+  },
+  "total_2021_2024_only": {
+   "days": 1063,
+   "E_MWh": 1553.5579620833335,
+   "loss_pct_main": 0.24437060310741407
+  },
+  "loss_pct_main_full": 0.23947090949118044
+ },
+ "extrapolation_exponent": {
+  "0.5": {
+   "uniform": {
+    "central_702": 0.5211237511113846,
+    "central_480": 0.013096939251630711,
+    "central_per_array": 0.0,
+    "string_100": 9.566327935747346,
+    "string_50": 5.023568353446303,
+    "string_25": 0.6500757546535741,
+    "string_100_cont": 13.226481040378813,
+    "residential_5": 0.02173507241668938,
+    "ranking_central_below_commercial_strings": true
+   },
+   "alpha=1": {
+    "central_702": 0.521388212169257,
+    "central_480": 0.05426825556980976,
+    "central_per_array": 0.0,
+    "string_100": 9.799156974162376,
+    "string_50": 4.790768382050007,
+    "string_25": 1.125236007426691,
+    "string_100_cont": 12.268458505266118,
+    "residential_5": 0.022960860468671556,
+    "ranking_central_below_commercial_strings": true
+   },
+   "alpha=0.1": {
+    "central_702": 0.5216526732271295,
+    "central_480": 0.04285101788214443,
+    "central_per_array": 0.0,
+    "string_100": 8.62021025127456,
+    "string_50": 4.221123604986321,
+    "string_25": 1.89327878203897,
+    "string_100_cont": 11.04221772510736,
+    "residential_5": 0.12428251781436789,
+    "ranking_central_below_commercial_strings": true
+   },
+   "single_array": {
+    "central_702": 0.5211237511113846,
+    "central_480": 0.2538808018234945,
+    "central_per_array": 0.0579026390123761,
+    "string_100": 4.096330481274025,
+    "string_50": 2.2950453653330705,
+    "string_25": 1.721615727469036,
+    "string_100_cont": 4.597235793005146,
+    "residential_5": 0.08863522574815817,
+    "ranking_central_below_commercial_strings": true
+   }
+  },
+  "1.0": {
+   "uniform": {
+    "central_702": 0.9079399973825537,
+    "central_480": 0.03497765555587527,
+    "central_per_array": 0.0,
+    "string_100": 10.229205499535118,
+    "string_50": 5.651285788871561,
+    "string_25": 1.0327026515536175,
+    "string_100_cont": 13.96480401484985,
+    "residential_5": 0.02173507241668938,
+    "ranking_central_below_commercial_strings": true
+   },
+   "alpha=1": {
+    "central_702": 0.9082044584404261,
+    "central_480": 0.10863832062573103,
+    "central_per_array": 0.0,
+    "string_100": 10.424084235309447,
+    "string_50": 5.477609217371182,
+    "string_25": 1.5102316798697997,
+    "string_100_cont": 13.017119589623398,
+    "residential_5": 0.024671706046157878,
+    "ranking_central_below_commercial_strings": true
+   },
+   "alpha=0.1": {
+    "central_702": 0.9084689194982984,
+    "central_480": 0.08666846902777137,
+    "central_per_array": 0.0,
+    "string_100": 9.188855191492753,
+    "string_50": 4.716014552525275,
+    "string_25": 2.155746147022371,
+    "string_100_cont": 11.747427587322633,
+    "residential_5": 0.1522718921386101,
+    "ranking_central_below_commercial_strings": true
+   },
+   "single_array": {
+    "central_702": 0.9079399973825537,
+    "central_480": 0.4423297423145776,
+    "central_per_array": 0.10088222193139537,
+    "string_100": 4.302411245153853,
+    "string_50": 2.4044689336663594,
+    "string_25": 1.7989074798171336,
+    "string_100_cont": 4.78964246920791,
+    "residential_5": 0.13040696226283646,
+    "ranking_central_below_commercial_strings": true
+   }
+  },
+  "1.5": {
+   "uniform": {
+    "central_702": 1.487037520358814,
+    "central_480": 0.1028141513799492,
+    "central_per_array": 0.0,
+    "string_100": 10.905282011317517,
+    "string_50": 6.423762715893124,
+    "string_25": 1.7346156364923626,
+    "string_100_cont": 14.713410284205368,
+    "residential_5": 0.02173507241668938,
+    "ranking_central_below_commercial_strings": true
+   },
+   "alpha=1": {
+    "central_702": 1.4873019814166866,
+    "central_480": 0.24832619016881347,
+    "central_per_array": 0.0,
+    "string_100": 11.074326324324515,
+    "string_50": 6.214959696731128,
+    "string_25": 2.0484200579463177,
+    "string_100_cont": 13.771283715017027,
+    "residential_5": 0.027577184211523435,
+    "ranking_central_below_commercial_strings": true
+   },
+   "alpha=0.1": {
+    "central_702": 1.487566442474559,
+    "central_480": 0.18726045551908416,
+    "central_per_array": 3.511765092725916e-05,
+    "string_100": 9.85828834903334,
+    "string_50": 5.319363116330328,
+    "string_25": 2.5054901966623175,
+    "string_100_cont": 12.508170218628063,
+    "residential_5": 0.1867521725651758,
+    "ranking_central_below_commercial_strings": true
+   },
+   "single_array": {
+    "central_702": 1.487037520358814,
+    "central_480": 0.7244541765850647,
+    "central_per_array": 0.16522639115097934,
+    "string_100": 4.575758220044255,
+    "string_50": 2.5898648676435103,
+    "string_25": 1.8918811814238046,
+    "string_100_cont": 5.1499169160226055,
+    "residential_5": 0.20592818625870857,
+    "ranking_central_below_commercial_strings": true
+   }
+  }
+ },
+ "years_2023_2024": {
+  "beta1_model": {
+   "central_702": 1.6089378798175378,
+   "central_480": 0.39179826476324275,
+   "central_per_array": 0.0,
+   "string_100": 10.156105292637681,
+   "string_50": 6.376024117565237,
+   "string_25": 1.7791383676341122,
+   "string_100_cont": 13.396464693041855,
+   "residential_5": 0.025363852519797617
+  },
+  "conserving": {
+   "uniform": {
+    "central_702": 1.6089378798175356,
+    "central_480": 0.06959898552524851,
+    "central_per_array": 0.0,
+    "string_100": 9.475474708908605,
+    "string_50": 6.039129225194752,
+    "string_25": 1.7172708278236026,
+    "string_100_cont": 13.258904510969996,
+    "residential_5": 0.025363852519798228
+   },
+   "alpha=1": {
+    "central_702": 1.6089378798175356,
+    "central_480": 0.21616112861820763,
+    "central_per_array": 0.0,
+    "string_100": 9.570609931262462,
+    "string_50": 5.845654429816305,
+    "string_25": 2.050392176622549,
+    "string_100_cont": 12.532620025517542,
+    "residential_5": 0.031032311704381726
+   },
+   "alpha=0.1": {
+    "central_702": 1.6089378798175356,
+    "central_480": 0.17244600645619323,
+    "central_per_array": 0.0,
+    "string_100": 8.530047294034446,
+    "string_50": 4.763132739900168,
+    "string_25": 2.334423807599479,
+    "string_100_cont": 11.412780473013772,
+    "residential_5": 0.18553895009792776
+   },
+   "single_array": {
+    "central_702": 1.6089378798175356,
+    "central_480": 0.783841531193158,
+    "central_per_array": 0.1787708755352821,
+    "string_100": 3.7532963087961058,
+    "string_50": 2.097031621965376,
+    "string_25": 1.5728079563481008,
+    "string_100_cont": 4.366979222387531,
+    "residential_5": 0.20645197222162584
+   }
+  },
+  "ranking_holds": false,
+  "event_loss_pct_main": 0.4196194508548344,
+  "sim_over_event_ratio": 1.2920534134587425
+ }
+}

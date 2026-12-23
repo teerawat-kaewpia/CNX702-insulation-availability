@@ -1,0 +1,23 @@
+{
+ "note": "Open external data used in the paper: source URL, version and SHA-256 of the files as downloaded for the analysis (December 2026). s15_download_external.py and s17_download_benchmark.py download them and report any checksum mismatch.",
+ "files": [
+  {"path": "plos_flood/s001.xlsx", "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0274839.s001",
+   "source": "Ketjoy, Mensin, Chamsa-ard (2022) PLOS ONE 17(9): e0274839, S1 data", "licence": "CC-BY-4.0",
+   "sha256": "2d9aa8dd32b4873fc5dad441d7129d2ed70200b35758762186a8e6924b379b82"},
+  {"path": "plos_flood/s002.xlsx", "url": "https://journals.plos.org/plosone/article/file?type=supplementary&id=10.1371/journal.pone.0274839.s002",
+   "source": "Ketjoy, Mensin, Chamsa-ard (2022) PLOS ONE 17(9): e0274839, S2 data (Fig 9)", "licence": "CC-BY-4.0",
+   "sha256": "b61506dada9c0ee29df8e26438a6668268bc5735ea43332b50546f1cb34e18c3"},
+  {"path": "romania/repo.zip", "url": "https://codeload.github.com/upb-nlp/PV-Generation-Dataset/zip/e14509a8c7f8d12a63afbedb052a8f6caa8c98fa",
+   "source": "Linca et al. (2026) Two-Site Solar PV Inverter & Weather Dataset (Romania), v1.0.0, https://github.com/upb-nlp/PV-Generation-Dataset",
+   "licence": "CC-BY-4.0", "git_commit": "e14509a8c7f8d12a63afbedb052a8f6caa8c98fa",
+   "sha256_branch_main_zip": "1e93d7af015d67214ce40eb24879b2b50553b09ccce0db3d9436a7bae989a079",
+   "verify": "the archive comment must equal the git commit; the commit-pinned archive has a different top folder name and therefore a different SHA-256 than the branch archive used for the analysis"},
+  {"path": "metar/VTCC_2017_2024.csv", "url": "see METAR_URL in s15_download_external.py (Iowa Environmental Mesonet ASOS archive)",
+   "sha256": "f53cbee830999b463d6bb3c7df501022dfd75aeac1836edfe490fa4525f6c664", "verify": "archive may be revised; differences are reported, not fatal"},
+  {"path": "power/2020.csv", "sha256": "63f053de82b8032a2f5c50a4f79ffd442305891320c68d7c4ceef94a8ecc0250"},
+  {"path": "power/2021.csv", "sha256": "0db49a5339f59dddcac1897c79a3e80dadab6adc7cc566a81d27606c1a146353"},
+  {"path": "power/2022.csv", "sha256": "003304dc725baa58f0400789424a88bf5d4bf6810b2529f089aa2df0aad92b2c"},
+  {"path": "power/2023.csv", "sha256": "eb006a0a0e8edc4b80f30e6d4d8c702f525748e113f31f1f19351b471eea7df4"},
+  {"path": "power/2024.csv", "sha256": "d544e343c9fbcc1909a186eb14a2faec8d21b0227fc3120ff2a5f6925ce17de1"}
+ ]
+}

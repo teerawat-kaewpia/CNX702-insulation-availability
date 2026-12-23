@@ -1,0 +1,228 @@
+{
+ "humidity": {
+  "n_hours": 35043,
+  "period": [
+   "2021-01-01 07:00:00",
+   "2024-12-31 23:00:00"
+  ],
+  "bias_era5_minus_metar": 6.020965994853381,
+  "r": 0.9006735180701252,
+  "rmse": 10.129688310018787,
+  "r_RH12": 0.925956011083981,
+  "share_metar_ge_95": 0.024170305053791058,
+  "share_era5_ge_95": 0.13891504722769168,
+  "metar_coverage_hours_share": 0.9991882212495026
+ },
+ "memory": {
+  "n_hours": 25678,
+  "models": {
+   "ERA5": {
+    "spec": "lg ~ RH_tm + C(hour)",
+    "loyo_r2_by_tm": {
+     "1": 0.48806365082023284,
+     "3": 0.5242676774721734,
+     "6": 0.5490537247963292,
+     "12": 0.5552169591935642,
+     "24": 0.5422203275225433,
+     "48": 0.5147959743709023,
+     "168": 0.44298564925680495
+    },
+    "best_t_m": 12,
+    "loyo_r2_best": 0.5552169591935642,
+    "holdout2024_r2_by_tm": {
+     "1": 0.517070992787937,
+     "3": 0.5603772700483661,
+     "6": 0.5872304458198532,
+     "12": 0.5921462693602108,
+     "24": 0.5825374232938243,
+     "48": 0.5646758805294263,
+     "168": 0.5082324854886555
+    },
+    "train_loyo_r2_by_tm": {
+     "1": 0.47739239588511384,
+     "3": 0.5091772147994984,
+     "6": 0.5310216882186083,
+     "12": 0.535473053064746,
+     "24": 0.5198750348457288,
+     "48": 0.4885389686060854,
+     "168": 0.4113279232818446
+    },
+    "holdout2024_t_m_selected_on_training": 12,
+    "holdout2024_r2_strict": 0.5921462693602108,
+    "holdout2024_best_t_m_posthoc": 12,
+    "holdout2024_r2_posthoc_max": 0.5921462693602108,
+    "two_tau_r2": 0.5964889772946769,
+    "b_fast": 0.13127360830344206,
+    "b_slow": -0.0367195912882642,
+    "factor_per_10pct_RH12": 3.0724974427140523
+   },
+   "METAR": {
+    "spec": "lg ~ RH_tm + C(hour)",
+    "loyo_r2_by_tm": {
+     "1": 0.6082113481826725,
+     "3": 0.6433595175734341,
+     "6": 0.6555873089171007,
+     "12": 0.642964544957628,
+     "24": 0.6141970800564844,
+     "48": 0.5766014502251859,
+     "168": 0.5032239618964638
+    },
+    "best_t_m": 6,
+    "loyo_r2_best": 0.6555873089171007,
+    "holdout2024_r2_by_tm": {
+     "1": 0.6392752484824481,
+     "3": 0.6675663939846167,
+     "6": 0.6712856895239121,
+     "12": 0.6528389363323648,
+     "24": 0.6244415044342407,
+     "48": 0.5922213346667149,
+     "168": 0.5272549106037803
+    },
+    "train_loyo_r2_by_tm": {
+     "1": 0.5989485105247508,
+     "3": 0.6357077894074122,
+     "6": 0.6501620399236038,
+     "12": 0.6389168224775149,
+     "24": 0.6093952542755231,
+     "48": 0.5692352119197989,
+     "168": 0.4909993131485421
+    },
+    "holdout2024_t_m_selected_on_training": 6,
+    "holdout2024_r2_strict": 0.6712856895239121,
+    "holdout2024_best_t_m_posthoc": 6,
+    "holdout2024_r2_posthoc_max": 0.6712856895239121,
+    "two_tau_r2": 0.6757675522859327,
+    "b_fast": 0.13285477824992242,
+    "b_slow": -0.029054068574693035,
+    "factor_per_10pct_RH12": 3.2232157837392124
+   }
+  }
+ },
+ "irradiance": {
+  "shift_h": 0.5,
+  "r_5min": 0.8818043804067627,
+  "r_hourly": 0.9181240317796981,
+  "r_daily": 0.9165517729300201,
+  "ratio_daily_median_plane_over_ghi": 1.1208845571780834,
+  "n_days": 1364,
+  "nMBE_daily_pct": -9.316535882668479
+ },
+ "available_power": {
+  "common_timestamps": {
+   "n_records": 257829,
+   "n_days": 1058,
+   "E_MWh": 1567.903984583333,
+   "onsite_b2_onsite_events": {
+    "trip_kWh": 2784.4479395808694,
+    "gate_kWh": 731.0074167293302,
+    "loss_pct": 0.22421368852152154
+   },
+   "satellite_onsite_events": {
+    "trip_kWh": 3505.4707957379946,
+    "gate_kWh": 1036.7635629738006,
+    "loss_pct": 0.289701053340896
+   },
+   "satellite_satellite_events": {
+    "trip_kWh": 3701.0707023019586,
+    "gate_kWh": 2611.8734082885267,
+    "loss_pct": 0.4026358866782353
+   },
+   "main_data_set": {
+    "n_records": 262356,
+    "n_days": 1077,
+    "E_MWh": 1585.3445287499999
+   }
+  },
+  "method": {
+   "parameter": "ALLSKY_SFC_SW_DWN (CERES SYN1deg all-sky surface shortwave downward irradiance, GHI), hourly, UTC",
+   "time_shift_h": 0.5,
+   "time_note": "UTC + 7 h to local time; the additional shift maximises the 5-min correlation with the plant pyranometer (an hourly mean is centred half an hour after its time stamp)",
+   "interpolation": "linear interpolation of the shifted hourly values to 5 min, negative values set to 0",
+   "scaling": "P_ext = k_d * GHI/1000 with k_d the daily median of Pac/(GHI/1000) at 10-14 h, GHI > 600 W/m2, normal operation, >= 6 steps; days without k_d use the 15-day running median; no transposition to the plane of array (tilt documented as 18 deg, azimuth not independently confirmed)"
+  },
+  "main_records_external_baseline": {
+   "E_MWh": 1568.6753170833333,
+   "trip_kWh": 3701.0707023019586,
+   "gate_kWh": 2611.8734082885267,
+   "loss_pct": 0.40243790680204344,
+   "n_days": 1060
+  },
+  "gap_records_external_baseline": {
+   "E_MWh": 484.20450282738096,
+   "trip_kWh": 187.18836365453123,
+   "gate_kWh": 261.6256284682779,
+   "loss_pct": 0.09269099925797498,
+   "n_days": 475
+  },
+  "all_records_external_baseline": {
+   "E_MWh": 2052.879819910714,
+   "trip_kWh": 3888.25906595649,
+   "gate_kWh": 2873.499036756805,
+   "loss_pct": 0.3293791500667284,
+   "n_days": 1091
+  },
+  "gap_by_year": {
+   "2020": {
+    "E_MWh": 9.7435375,
+    "trip_kWh": 0.0,
+    "gate_kWh": 0.0,
+    "loss_pct": 0.0,
+    "n_days": 6
+   },
+   "2021": {
+    "E_MWh": 301.40167249999996,
+    "trip_kWh": 20.36297563669462,
+    "gate_kWh": 2.875993471630805,
+    "loss_pct": 0.007710298657458653,
+    "n_days": 247
+   },
+   "2022": {
+    "E_MWh": 81.90511000000002,
+    "trip_kWh": 7.242121614471176,
+    "gate_kWh": 14.517460716720963,
+    "loss_pct": 0.026566819007009614,
+    "n_days": 103
+   },
+   "2023": {
+    "E_MWh": 12.2230025,
+    "trip_kWh": 0.0,
+    "gate_kWh": 0.0,
+    "loss_pct": 0.0,
+    "n_days": 27
+   },
+   "2024": {
+    "E_MWh": 78.93118032738096,
+    "trip_kWh": 159.58326640336543,
+    "gate_kWh": 244.2321742799261,
+    "loss_pct": 0.5116044622776398,
+    "n_days": 92
+   }
+  },
+  "accuracy_normal_with_onsite": {
+   "nRMSE_pct": 31.942816697216156,
+   "MBE_pct": 5.631868066054144
+  },
+  "accuracy_normal_in_gaps": {
+   "nRMSE_pct": 34.06547448593243,
+   "MBE_pct": 6.608906400601243
+  },
+  "r_Pext_vs_b2_on_main_records": 0.952321132648357,
+  "n_records": 307008,
+  "n_gap_records": 48978
+ },
+ "plant_facts": {
+  "first_record": "2017-11-01 00:00:00",
+  "Pac_max_kW": 597.62,
+  "Pac_q999_kW": 475.33142000000225,
+  "Vpv_q05_q50_q95_at_high_power": [
+   582.72,
+   622.17,
+   663.83
+  ],
+  "Vpv_max_recorded": 852.2535589999729
+ },
+ "sources": {
+  "metar": "Iowa Environmental Mesonet ASOS/METAR archive, station VTCC (Chiang Mai International Airport), https://mesonet.agron.iastate.edu/request/download.phtml",
+  "power": "NASA POWER hourly API (ALLSKY_SFC_SW_DWN, T2M, RH2M, WS10M), https://power.larc.nasa.gov/, point 18.92N 98.93E"
+ }
+}

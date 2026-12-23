@@ -1,0 +1,544 @@
+{
+ "fine_grid": {
+  "n_draws": 10000,
+  "target_pct": 1.0,
+  "q": 0.9,
+  "leakage": "2024",
+  "results": {
+   "TL_continuous": {
+    "largest_point": null,
+    "largest_conservative": null,
+    "non_monotone": false,
+    "n_sizes": 3,
+    "range_kWp": [
+     6.0,
+     18.0
+    ]
+   },
+   "TL_startup": {
+    "largest_point": 6.0,
+    "largest_conservative": 6.0,
+    "non_monotone": false,
+    "n_sizes": 3,
+    "range_kWp": [
+     6.0,
+     18.0
+    ]
+   },
+   "low_R_continuous": {
+    "largest_point": 474.0,
+    "largest_conservative": 474.0,
+    "non_monotone": false,
+    "n_sizes": 37,
+    "range_kWp": [
+     360.0,
+     576.0
+    ]
+   }
+  },
+  "table": [
+   {
+    "design": "low_R_continuous",
+    "units": 60,
+    "P_kWp": 360.0,
+    "n": 10000,
+    "p_comply": 0.9971,
+    "wilson_lo": 0.995838198145148,
+    "wilson_hi": 0.9979800166494565,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 61,
+    "P_kWp": 366.0,
+    "n": 10000,
+    "p_comply": 0.9953,
+    "wilson_lo": 0.9937560806377167,
+    "wilson_hi": 0.9964635166018075,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 62,
+    "P_kWp": 372.0,
+    "n": 10000,
+    "p_comply": 0.9959,
+    "wilson_lo": 0.9944429742856884,
+    "wilson_hi": 0.9969761621388626,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 63,
+    "P_kWp": 378.0,
+    "n": 10000,
+    "p_comply": 0.9953,
+    "wilson_lo": 0.9937560806377167,
+    "wilson_hi": 0.9964635166018075,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 64,
+    "P_kWp": 384.0,
+    "n": 10000,
+    "p_comply": 0.9938,
+    "wilson_lo": 0.9920605121606315,
+    "wilson_hi": 0.9951602371163263,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 65,
+    "P_kWp": 390.0,
+    "n": 10000,
+    "p_comply": 0.9931,
+    "wilson_lo": 0.9912774688801183,
+    "wilson_hi": 0.9945438180143082,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 66,
+    "P_kWp": 396.0,
+    "n": 10000,
+    "p_comply": 0.9891,
+    "wilson_lo": 0.9868688028733781,
+    "wilson_hi": 0.9909555561208705,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 67,
+    "P_kWp": 402.0,
+    "n": 10000,
+    "p_comply": 0.9895,
+    "wilson_lo": 0.9873057537505475,
+    "wilson_hi": 0.9913182980337191,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 68,
+    "P_kWp": 408.0,
+    "n": 10000,
+    "p_comply": 0.984,
+    "wilson_lo": 0.9813482837177882,
+    "wilson_hi": 0.9862799922037336,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 69,
+    "P_kWp": 414.0,
+    "n": 10000,
+    "p_comply": 0.9829,
+    "wilson_lo": 0.9801672653118966,
+    "wilson_hi": 0.9852618554370763,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 70,
+    "P_kWp": 420.0,
+    "n": 10000,
+    "p_comply": 0.9792,
+    "wilson_lo": 0.9762132712302493,
+    "wilson_hi": 0.981818691211059,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 71,
+    "P_kWp": 426.0,
+    "n": 10000,
+    "p_comply": 0.9762,
+    "wilson_lo": 0.9730245729515548,
+    "wilson_hi": 0.9790096935646202,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 72,
+    "P_kWp": 432.0,
+    "n": 10000,
+    "p_comply": 0.9688,
+    "wilson_lo": 0.9652082620055177,
+    "wilson_hi": 0.9720316878953282,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 73,
+    "P_kWp": 438.0,
+    "n": 10000,
+    "p_comply": 0.9647,
+    "wilson_lo": 0.9609009181067916,
+    "wilson_hi": 0.9681421806963721,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 74,
+    "P_kWp": 444.0,
+    "n": 10000,
+    "p_comply": 0.9559,
+    "wilson_lo": 0.9516976754391525,
+    "wilson_hi": 0.9597521819836198,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 75,
+    "P_kWp": 450.0,
+    "n": 10000,
+    "p_comply": 0.9491,
+    "wilson_lo": 0.9446169629810672,
+    "wilson_hi": 0.9532381170114028,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 76,
+    "P_kWp": 456.0,
+    "n": 10000,
+    "p_comply": 0.9436,
+    "wilson_lo": 0.9389057385120014,
+    "wilson_hi": 0.947953565617724,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 77,
+    "P_kWp": 462.0,
+    "n": 10000,
+    "p_comply": 0.9309,
+    "wilson_lo": 0.9257616972104873,
+    "wilson_hi": 0.9357073608361733,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 78,
+    "P_kWp": 468.0,
+    "n": 10000,
+    "p_comply": 0.9212,
+    "wilson_lo": 0.915756034468181,
+    "wilson_hi": 0.9263204734205484,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 79,
+    "P_kWp": 474.0,
+    "n": 10000,
+    "p_comply": 0.9124,
+    "wilson_lo": 0.9066992733337789,
+    "wilson_hi": 0.9177839931745593,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 80,
+    "P_kWp": 480.0,
+    "n": 10000,
+    "p_comply": 0.8989,
+    "wilson_lo": 0.8928373289315279,
+    "wilson_hi": 0.90465630591371,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 81,
+    "P_kWp": 486.0,
+    "n": 10000,
+    "p_comply": 0.8869,
+    "wilson_lo": 0.8805432255316621,
+    "wilson_hi": 0.8929596256130421,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 82,
+    "P_kWp": 492.0,
+    "n": 10000,
+    "p_comply": 0.878,
+    "wilson_lo": 0.8714396308129702,
+    "wilson_hi": 0.8842700557538383,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 83,
+    "P_kWp": 498.0,
+    "n": 10000,
+    "p_comply": 0.862,
+    "wilson_lo": 0.8551008164212287,
+    "wilson_hi": 0.8686211585448683,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 84,
+    "P_kWp": 504.0,
+    "n": 10000,
+    "p_comply": 0.8458,
+    "wilson_lo": 0.8385889709075023,
+    "wilson_hi": 0.8527454460628743,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 85,
+    "P_kWp": 510.0,
+    "n": 10000,
+    "p_comply": 0.8272,
+    "wilson_lo": 0.8196644528281162,
+    "wilson_hi": 0.8344842494064334,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 86,
+    "P_kWp": 516.0,
+    "n": 10000,
+    "p_comply": 0.819,
+    "wilson_lo": 0.8113315983546596,
+    "wilson_hi": 0.8264234016845251,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 87,
+    "P_kWp": 522.0,
+    "n": 10000,
+    "p_comply": 0.8078,
+    "wilson_lo": 0.7999594032914707,
+    "wilson_hi": 0.815404198627216,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 88,
+    "P_kWp": 528.0,
+    "n": 10000,
+    "p_comply": 0.7926,
+    "wilson_lo": 0.7845416572951684,
+    "wilson_hi": 0.8004336186028425,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 89,
+    "P_kWp": 534.0,
+    "n": 10000,
+    "p_comply": 0.7811,
+    "wilson_lo": 0.7728882786043535,
+    "wilson_hi": 0.7890958295806462,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 90,
+    "P_kWp": 540.0,
+    "n": 10000,
+    "p_comply": 0.7693,
+    "wilson_lo": 0.7609404196871492,
+    "wilson_hi": 0.7774527511923257,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 91,
+    "P_kWp": 546.0,
+    "n": 10000,
+    "p_comply": 0.7567,
+    "wilson_lo": 0.7481925966893623,
+    "wilson_hi": 0.7650102513045525,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 92,
+    "P_kWp": 552.0,
+    "n": 10000,
+    "p_comply": 0.7364,
+    "wilson_lo": 0.7276749367012164,
+    "wilson_hi": 0.7449435021992957,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 93,
+    "P_kWp": 558.0,
+    "n": 10000,
+    "p_comply": 0.7293,
+    "wilson_lo": 0.7205044734733621,
+    "wilson_hi": 0.7379194184043341,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 94,
+    "P_kWp": 564.0,
+    "n": 10000,
+    "p_comply": 0.7234,
+    "wilson_lo": 0.7145480634666627,
+    "wilson_hi": 0.7320803597582713,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 95,
+    "P_kWp": 570.0,
+    "n": 10000,
+    "p_comply": 0.7126,
+    "wilson_lo": 0.7036497121009736,
+    "wilson_hi": 0.72138700579348,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "low_R_continuous",
+    "units": 96,
+    "P_kWp": 576.0,
+    "n": 10000,
+    "p_comply": 0.6986,
+    "wilson_lo": 0.6895313644119362,
+    "wilson_hi": 0.707516105831895,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "TL_startup",
+    "units": 1,
+    "P_kWp": 6.0,
+    "n": 10000,
+    "p_comply": 0.9125,
+    "wilson_lo": 0.9068020923064561,
+    "wilson_hi": 0.9178810973993863,
+    "admissible_point": true,
+    "admissible_conservative": true
+   },
+   {
+    "design": "TL_startup",
+    "units": 2,
+    "P_kWp": 12.0,
+    "n": 10000,
+    "p_comply": 0.4798,
+    "wilson_lo": 0.4700176351344206,
+    "wilson_hi": 0.48959787896968104,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "TL_startup",
+    "units": 3,
+    "P_kWp": 18.0,
+    "n": 10000,
+    "p_comply": 0.176,
+    "wilson_lo": 0.1686607409284008,
+    "wilson_hi": 0.1835880991571919,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "TL_continuous",
+    "units": 1,
+    "P_kWp": 6.0,
+    "n": 10000,
+    "p_comply": 0.7515,
+    "wilson_lo": 0.7429344897767074,
+    "wilson_hi": 0.7598723519469759,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "TL_continuous",
+    "units": 2,
+    "P_kWp": 12.0,
+    "n": 10000,
+    "p_comply": 0.2293,
+    "wilson_lo": 0.22116538003293595,
+    "wilson_hi": 0.23764252432252686,
+    "admissible_point": false,
+    "admissible_conservative": false
+   },
+   {
+    "design": "TL_continuous",
+    "units": 3,
+    "P_kWp": 18.0,
+    "n": 10000,
+    "p_comply": 0.0261,
+    "wilson_lo": 0.02315240678004198,
+    "wilson_hi": 0.029411560246385148,
+    "admissible_point": false,
+    "admissible_conservative": false
+   }
+  ]
+ },
+ "grid_kWp": [
+  6.0,
+  12.0,
+  18.0,
+  24.0,
+  30.0,
+  36.0,
+  48.0,
+  60.0,
+  78.0,
+  96.0,
+  120.0,
+  150.0,
+  180.0,
+  240.0,
+  300.0,
+  360.0,
+  480.0,
+  570.0,
+  702.0
+ ],
+ "perarray_conserving": {
+  "q95": 0.0,
+  "q99": 0.0005572020749439162,
+  "max": 0.029188616036802,
+  "share_zero": 0.9533,
+  "share_gt_0p01": 0.0005,
+  "n": 10000
+ }
+}

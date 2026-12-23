@@ -1,0 +1,265 @@
+{
+ "dew_gate_multiplier": {
+  "R_clear_kohm": 1.3,
+  "results": {
+   "b1|m=1.0": {
+    "trip_kWh": 3531.5196636968585,
+    "gate_kWh": 273.1202196158538,
+    "total_kWh": 3804.639883312712,
+    "pct_of_actual": 0.2399882053595356,
+    "n_gate_days": 80
+   },
+   "b1|m=1.25": {
+    "trip_kWh": 3531.5196636968585,
+    "gate_kWh": 388.6089123417588,
+    "total_kWh": 3920.128576038617,
+    "pct_of_actual": 0.2472729747349953,
+    "n_gate_days": 179
+   },
+   "b1|m=1.5": {
+    "trip_kWh": 3531.5196636968585,
+    "gate_kWh": 813.9850718897203,
+    "total_kWh": 4345.504735586579,
+    "pct_of_actual": 0.2741047549464147,
+    "n_gate_days": 241
+   },
+   "b1|m=2.0": {
+    "trip_kWh": 3531.5196636968585,
+    "gate_kWh": 896.4513721723381,
+    "total_kWh": 4427.971035869196,
+    "pct_of_actual": 0.27930654539556327,
+    "n_gate_days": 299
+   },
+   "b1|m=3.0": {
+    "trip_kWh": 3531.5196636968585,
+    "gate_kWh": 2347.4019409768653,
+    "total_kWh": 5878.921604673724,
+    "pct_of_actual": 0.3708292738934855,
+    "n_gate_days": 343
+   },
+   "b1|no_riso_condition": {
+    "trip_kWh": 3531.5196636968585,
+    "gate_kWh": 3157.8229995222537,
+    "total_kWh": 6689.342663219112,
+    "pct_of_actual": 0.4219488282773129,
+    "n_gate_days": 565
+   },
+   "b2|m=1.0": {
+    "trip_kWh": 3046.4242350559343,
+    "gate_kWh": 241.68587274314308,
+    "total_kWh": 3288.110107799078,
+    "pct_of_actual": 0.2074066581849979,
+    "n_gate_days": 80
+   },
+   "b2|m=1.25": {
+    "trip_kWh": 3046.4242350559343,
+    "gate_kWh": 345.56707574122674,
+    "total_kWh": 3391.991310797161,
+    "pct_of_actual": 0.2139592529752288,
+    "n_gate_days": 179
+   },
+   "b2|m=1.5": {
+    "trip_kWh": 3046.4242350559343,
+    "gate_kWh": 750.0147265103587,
+    "total_kWh": 3796.438961566293,
+    "pct_of_actual": 0.23947090949118044,
+    "n_gate_days": 241
+   },
+   "b2|m=2.0": {
+    "trip_kWh": 3046.4242350559343,
+    "gate_kWh": 826.5154478878151,
+    "total_kWh": 3872.9396829437496,
+    "pct_of_actual": 0.24429640451703297,
+    "n_gate_days": 299
+   },
+   "b2|m=3.0": {
+    "trip_kWh": 3046.4242350559343,
+    "gate_kWh": 2246.679889587398,
+    "total_kWh": 5293.104124643332,
+    "pct_of_actual": 0.33387721272276366,
+    "n_gate_days": 343
+   },
+   "b2|no_riso_condition": {
+    "trip_kWh": 3046.4242350559343,
+    "gate_kWh": 3015.8291443394573,
+    "total_kWh": 6062.253379395392,
+    "pct_of_actual": 0.38239343369578543,
+    "n_gate_days": 565
+   },
+   "b3|m=1.0": {
+    "trip_kWh": 3444.6337833287785,
+    "gate_kWh": 264.78076581032764,
+    "total_kWh": 3709.4145491391064,
+    "pct_of_actual": 0.23398160348551347,
+    "n_gate_days": 80
+   },
+   "b3|m=1.25": {
+    "trip_kWh": 3444.6337833287785,
+    "gate_kWh": 386.49436803751644,
+    "total_kWh": 3831.128151366295,
+    "pct_of_actual": 0.24165902628036529,
+    "n_gate_days": 179
+   },
+   "b3|m=1.5": {
+    "trip_kWh": 3444.6337833287785,
+    "gate_kWh": 836.8629645733361,
+    "total_kWh": 4281.496747902114,
+    "pct_of_actual": 0.27006727372238487,
+    "n_gate_days": 241
+   },
+   "b3|m=2.0": {
+    "trip_kWh": 3444.6337833287785,
+    "gate_kWh": 924.4392338940844,
+    "total_kWh": 4369.073017222863,
+    "pct_of_actual": 0.2755913896311079,
+    "n_gate_days": 299
+   },
+   "b3|m=3.0": {
+    "trip_kWh": 3444.6337833287785,
+    "gate_kWh": 2352.38089344215,
+    "total_kWh": 5797.014676770929,
+    "pct_of_actual": 0.3656627674075183,
+    "n_gate_days": 343
+   },
+   "b3|no_riso_condition": {
+    "trip_kWh": 3444.6337833287785,
+    "gate_kWh": 3168.309464954219,
+    "total_kWh": 6612.943248282997,
+    "pct_of_actual": 0.41712972343602306,
+    "n_gate_days": 565
+   }
+  },
+  "reproduces_main": true
+ },
+ "baseline_refit": {
+  "fit_rule": "b2: daily median of P_ac/(I/1000) over 10-14 h records with I > 600 W/m2 and >= 6 records; 15-day centred running median for days without a fit; fitting records restricted to the variant's mask",
+  "results": {
+   "as_published": {
+    "common_days": {
+     "n_days": 830,
+     "share_of_event_loss_main": 0.8352403683954697,
+     "loss_pct_variant": 0.21602324247982538,
+     "loss_pct_main": 0.21602324247982538
+    },
+    "n_fit_records": 28046,
+    "n_days_with_k": 830,
+    "k_median": 355.80886850695276,
+    "k_change_median_pct": 0.0,
+    "nRMSE_pct": 10.673187689725868,
+    "MBE_pct": 0.011013739580547893,
+    "share_records_without_baseline": 0.0,
+    "share_event_loss_on_fallback_records": 0.0,
+    "share_event_loss_on_own_fit_days": 0.8352403683954697,
+    "share_event_loss_on_running_median": 0.1647596316045303,
+    "event_loss": {
+     "trip_kWh": 3046.4242350559343,
+     "gate_kWh": 750.0147265103587,
+     "total_kWh": 3796.438961566293,
+     "pct_of_actual": 0.23947090949118044,
+     "n_gate_days": 241
+    },
+    "reproduces_P_b2": 0.0
+   },
+   "no_warning_records": {
+    "common_days": {
+     "n_days": 687,
+     "share_of_event_loss_main": 0.5649624189419591,
+     "loss_pct_variant": 0.16461065228564906,
+     "loss_pct_main": 0.16465187943633208
+    },
+    "n_fit_records": 21364,
+    "n_days_with_k": 687,
+    "k_median": 355.1543209876543,
+    "k_change_median_pct": 0.0,
+    "nRMSE_pct": 10.696657729360226,
+    "MBE_pct": -0.13752693383652234,
+    "share_records_without_baseline": 0.05086599887176202,
+    "share_event_loss_on_fallback_records": 0.047006926642575324,
+    "share_event_loss_on_own_fit_days": 0.5649624189419591,
+    "share_event_loss_on_running_median": 0.3880306544154658,
+    "event_loss": {
+     "trip_kWh": 3081.334979180256,
+     "gate_kWh": 749.3431107185634,
+     "total_kWh": 3830.678089898819,
+     "pct_of_actual": 0.2416306374059399,
+     "n_gate_days": 241
+    }
+   },
+   "no_days_with_events": {
+    "common_days": {
+     "n_days": 621,
+     "share_of_event_loss_main": 0.11711607618499487,
+     "loss_pct_variant": 0.04007392492290105,
+     "loss_pct_main": 0.04007392492290105
+    },
+    "n_fit_records": 21015,
+    "n_days_with_k": 621,
+    "k_median": 360.26986506746624,
+    "k_change_median_pct": 0.0,
+    "nRMSE_pct": 10.687051196064788,
+    "MBE_pct": 0.06610435637906982,
+    "share_records_without_baseline": 0.021550869810486484,
+    "share_event_loss_on_fallback_records": 0.07034749958964266,
+    "share_event_loss_on_own_fit_days": 0.11711607618499487,
+    "share_event_loss_on_running_median": 0.8125364242253627,
+    "event_loss": {
+     "trip_kWh": 3089.765623282326,
+     "gate_kWh": 751.9410047705674,
+     "total_kWh": 3841.7066280528934,
+     "pct_of_actual": 0.24232629301606587,
+     "n_gate_days": 241
+    }
+   },
+   "no_warning_no_event_days": {
+    "common_days": {
+     "n_days": 532,
+     "share_of_event_loss_main": 0.10929970255839638,
+     "loss_pct_variant": 0.04079468575301991,
+     "loss_pct_main": 0.04093934276382271
+    },
+    "n_fit_records": 16796,
+    "n_days_with_k": 532,
+    "k_median": 359.52570243398077,
+    "k_change_median_pct": 0.0,
+    "nRMSE_pct": 10.609563591606051,
+    "MBE_pct": -0.08960612760097729,
+    "share_records_without_baseline": 0.0793540075317507,
+    "share_event_loss_on_fallback_records": 0.08085061759805146,
+    "share_event_loss_on_own_fit_days": 0.10929970255839638,
+    "share_event_loss_on_running_median": 0.8098496798435522,
+    "event_loss": {
+     "trip_kWh": 3088.676104756344,
+     "gate_kWh": 750.2937859036231,
+     "total_kWh": 3838.969890659967,
+     "pct_of_actual": 0.24215366572002417,
+     "n_gate_days": 241
+    }
+   },
+   "no_top1pct_power": {
+    "common_days": {
+     "n_days": 827,
+     "share_of_event_loss_main": 0.8346991785722584,
+     "loss_pct_variant": 0.21414013604372353,
+     "loss_pct_main": 0.2163605139665867
+    },
+    "n_fit_records": 25527,
+    "n_days_with_k": 827,
+    "k_median": 354.9978127734033,
+    "k_change_median_pct": 0.0,
+    "nRMSE_pct": 10.816049530767417,
+    "MBE_pct": -0.03652026234749076,
+    "share_records_without_baseline": 0.00017533427861382567,
+    "share_event_loss_on_fallback_records": 0.0,
+    "share_event_loss_on_own_fit_days": 0.8346991785722584,
+    "share_event_loss_on_running_median": 0.16530082142774163,
+    "event_loss": {
+     "trip_kWh": 3009.9014746415464,
+     "gate_kWh": 747.6384593608634,
+     "total_kWh": 3757.5399340024096,
+     "pct_of_actual": 0.2370172455172962,
+     "n_gate_days": 241
+    }
+   }
+  }
+ }
+}

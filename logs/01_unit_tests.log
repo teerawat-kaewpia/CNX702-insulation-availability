@@ -1,0 +1,26 @@
+# unit tests of the simulator kernels and allocation; run inside this package, no data needed
+# command: python -m pytest tests -v -p no:cacheprovider --ignore=tests/regression_plant_data.py
+# exit code: 0
+
+============================= test session starts =============================
+platform win32 -- Python 3.13.7, pytest-9.2.0, pluggy-1.7.0 -- <python>\python.exe
+rootdir: <package>\code
+collecting ... collected 15 items
+
+tests/test_simulator.py::test_default_options_reproduce_original_logic PASSED [  6%]
+tests/test_simulator.py::test_trip_and_clearance_thresholds PASSED       [ 13%]
+tests/test_simulator.py::test_restart_delay_continuous PASSED            [ 20%]
+tests/test_simulator.py::test_hysteresis_across_midnight PASSED          [ 26%]
+tests/test_simulator.py::test_startup_one_shot_vs_requalification PASSED [ 33%]
+tests/test_simulator.py::test_startup_needs_power_and_repeats_daily PASSED [ 40%]
+tests/test_simulator.py::test_missing_timesteps PASSED                   [ 46%]
+tests/test_simulator.py::test_allocation_conserves_conductance_and_capacity PASSED [ 53%]
+tests/test_simulator.py::test_allocation_at_logged_string_levels PASSED  [ 60%]
+tests/test_simulator.py::test_single_block_equals_whole_plant PASSED     [ 66%]
+tests/test_simulator.py::test_loss_between_0_and_100_percent PASSED      [ 73%]
+tests/test_simulator.py::test_wilson_interval PASSED                     [ 80%]
+tests/test_simulator.py::test_admissible_size_rule PASSED                [ 86%]
+tests/test_simulator.py::test_two_component_allocation PASSED            [ 93%]
+tests/test_simulator.py::test_month_resolved_numerator PASSED            [100%]
+
+============================= 15 passed in 4.21s ==============================

@@ -1,0 +1,2350 @@
+{
+ "n_draws": 10000,
+ "candidate_kWp": {
+  "low_R_continuous": [
+   360,
+   366,
+   372,
+   378,
+   384,
+   390,
+   396,
+   402,
+   408,
+   414,
+   420,
+   426,
+   432,
+   438,
+   444,
+   450,
+   456,
+   462,
+   468,
+   474,
+   480,
+   486,
+   492,
+   498,
+   504,
+   510,
+   516,
+   522,
+   528,
+   534,
+   540,
+   546,
+   552,
+   558,
+   564,
+   570,
+   576,
+   702
+  ],
+  "TL_startup": [
+   6,
+   12,
+   18
+  ],
+  "TL_continuous": [
+   6,
+   12,
+   18
+  ]
+ },
+ "results": [
+  {
+   "scheme": "shared",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9947,
+    "p_design_wilson": [
+     0.9930745610923404,
+     0.9959454969621573
+    ],
+    "p_test": 0.704,
+    "p_test_wilson": [
+     0.6949758136414657,
+     0.7128675092676056
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9947,
+    "p_design_wilson": [
+     0.9930745610923404,
+     0.9959454969621573
+    ],
+    "p_test": 0.704,
+    "p_test_wilson": [
+     0.6949758136414657,
+     0.7128675092676056
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 474.0,
+   "test_optimal_conservative_kWp": 474.0,
+   "extended": {
+    "point": {
+     "size_kWp": 696.0,
+     "p_design": 0.9295,
+     "p_design_wilson": [
+      0.9243159586844091,
+      0.9343541745971894
+     ],
+     "p_test": 0.5589,
+     "p_test_wilson": [
+      0.549147458176012,
+      0.5686073051541071
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 696.0,
+     "p_design": 0.9295,
+     "p_design_wilson": [
+      0.9243159586844091,
+      0.9343541745971894
+     ],
+     "p_test": 0.5589,
+     "p_test_wilson": [
+      0.549147458176012,
+      0.5686073051541071
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 474.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.968,
+    "p_design_wilson": [
+     0.964366665358679,
+     0.9712738989621313
+    ],
+    "p_test": 0.914,
+    "p_test_wilson": [
+     0.9083446389516421,
+     0.9193373987167672
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.968,
+    "p_design_wilson": [
+     0.964366665358679,
+     0.9712738989621313
+    ],
+    "p_test": 0.914,
+    "p_test_wilson": [
+     0.9083446389516421,
+     0.9193373987167672
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.968,
+     "p_design_wilson": [
+      0.964366665358679,
+      0.9712738989621313
+     ],
+     "p_test": 0.914,
+     "p_test_wilson": [
+      0.9083446389516421,
+      0.9193373987167672
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.968,
+     "p_design_wilson": [
+      0.964366665358679,
+      0.9712738989621313
+     ],
+     "p_test": 0.914,
+     "p_test_wilson": [
+      0.9083446389516421,
+      0.9193373987167672
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9993,
+    "p_design_wilson": [
+     0.9985556471425939,
+     0.9996608779971082
+    ],
+    "p_test": 0.8068,
+    "p_test_wilson": [
+     0.7989445271106043,
+     0.8144198428330381
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9993,
+    "p_design_wilson": [
+     0.9985556471425939,
+     0.9996608779971082
+    ],
+    "p_test": 0.8068,
+    "p_test_wilson": [
+     0.7989445271106043,
+     0.8144198428330381
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 522.0,
+   "test_optimal_conservative_kWp": 522.0,
+   "extended": {
+    "point": {
+     "size_kWp": 696.0,
+     "p_design": 0.9839,
+     "p_design_wilson": [
+      0.9812407998354532,
+      0.9861875528885643
+     ],
+     "p_test": 0.6606,
+     "p_test_wilson": [
+      0.6512591932153219,
+      0.6698174619768195
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 696.0,
+     "p_design": 0.9839,
+     "p_design_wilson": [
+      0.9812407998354532,
+      0.9861875528885643
+     ],
+     "p_test": 0.6606,
+     "p_test_wilson": [
+      0.6512591932153219,
+      0.6698174619768195
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 522.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9637,
+    "p_design_wilson": [
+     0.9598524169268198,
+     0.9671914499012996
+    ],
+    "p_test": 0.9625,
+    "p_test_wilson": [
+     0.9585951976713952,
+     0.9660495907866707
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9637,
+    "p_design_wilson": [
+     0.9598524169268198,
+     0.9671914499012996
+    ],
+    "p_test": 0.9625,
+    "p_test_wilson": [
+     0.9585951976713952,
+     0.9660495907866707
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9637,
+     "p_design_wilson": [
+      0.9598524169268198,
+      0.9671914499012996
+     ],
+     "p_test": 0.9625,
+     "p_test_wilson": [
+      0.9585951976713952,
+      0.9660495907866707
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9637,
+     "p_design_wilson": [
+      0.9598524169268198,
+      0.9671914499012996
+     ],
+     "p_test": 0.9625,
+     "p_test_wilson": [
+      0.9585951976713952,
+      0.9660495907866707
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "TL_continuous",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9024,
+    "p_design_wilson": [
+     0.8964277860715694,
+     0.908063160686324
+    ],
+    "p_test": 0.8373,
+    "p_test_wilson": [
+     0.8299365039833787,
+     0.84440444119912
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9024,
+     "p_design_wilson": [
+      0.8964277860715694,
+      0.908063160686324
+     ],
+     "p_test": 0.8373,
+     "p_test_wilson": [
+      0.8299365039833787,
+      0.84440444119912
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9589,
+    "p_design_wilson": [
+     0.9548295129721371,
+     0.9626180403757687
+    ],
+    "p_test": 0.704,
+    "p_test_wilson": [
+     0.6949758136414657,
+     0.7128675092676056
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9589,
+    "p_design_wilson": [
+     0.9548295129721371,
+     0.9626180403757687
+    ],
+    "p_test": 0.704,
+    "p_test_wilson": [
+     0.6949758136414657,
+     0.7128675092676056
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 474.0,
+   "test_optimal_conservative_kWp": 474.0,
+   "extended": {
+    "point": {
+     "size_kWp": 624.0,
+     "p_design": 0.9046,
+     "p_design_wilson": [
+      0.8986858116883032,
+      0.9102034454146879
+     ],
+     "p_test": 0.63,
+     "p_test_wilson": [
+      0.6204887993557002,
+      0.6394113574000804
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 618.0,
+     "p_design": 0.9088,
+     "p_design_wilson": [
+      0.9029992065864447,
+      0.9142868248117333
+     ],
+     "p_test": 0.6436,
+     "p_test_wilson": [
+      0.6341593641119627,
+      0.6529303475044226
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 474.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9614,
+    "p_design_wilson": [
+     0.9574436484336815,
+     0.9650019848518356
+    ],
+    "p_test": 0.914,
+    "p_test_wilson": [
+     0.9083446389516421,
+     0.9193373987167672
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9614,
+    "p_design_wilson": [
+     0.9574436484336815,
+     0.9650019848518356
+    ],
+    "p_test": 0.914,
+    "p_test_wilson": [
+     0.9083446389516421,
+     0.9193373987167672
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9614,
+     "p_design_wilson": [
+      0.9574436484336815,
+      0.9650019848518356
+     ],
+     "p_test": 0.914,
+     "p_test_wilson": [
+      0.9083446389516421,
+      0.9193373987167672
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9614,
+     "p_design_wilson": [
+      0.9574436484336815,
+      0.9650019848518356
+     ],
+     "p_test": 0.914,
+     "p_test_wilson": [
+      0.9083446389516421,
+      0.9193373987167672
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 522.0,
+    "p_design": 0.9061,
+    "p_design_wilson": [
+     0.9002259083744245,
+     0.9116621966911335
+    ],
+    "p_test": 0.8165,
+    "p_test_wilson": [
+     0.8087922556325722,
+     0.8239646644690015
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 522.0,
+    "p_design": 0.9061,
+    "p_design_wilson": [
+     0.9002259083744245,
+     0.9116621966911335
+    ],
+    "p_test": 0.8165,
+    "p_test_wilson": [
+     0.8087922556325722,
+     0.8239646644690015
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 474.0,
+   "test_optimal_conservative_kWp": 474.0,
+   "extended": {
+    "point": {
+     "size_kWp": 522.0,
+     "p_design": 0.9061,
+     "p_design_wilson": [
+      0.9002259083744245,
+      0.9116621966911335
+     ],
+     "p_test": 0.8165,
+     "p_test_wilson": [
+      0.8087922556325722,
+      0.8239646644690015
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 522.0,
+     "p_design": 0.9061,
+     "p_design_wilson": [
+      0.9002259083744245,
+      0.9116621966911335
+     ],
+     "p_test": 0.8165,
+     "p_test_wilson": [
+      0.8087922556325722,
+      0.8239646644690015
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 474.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9625,
+    "p_design_wilson": [
+     0.9585951976713952,
+     0.9660495907866707
+    ],
+    "p_test": 0.914,
+    "p_test_wilson": [
+     0.9083446389516421,
+     0.9193373987167672
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9625,
+    "p_design_wilson": [
+     0.9585951976713952,
+     0.9660495907866707
+    ],
+    "p_test": 0.914,
+    "p_test_wilson": [
+     0.9083446389516421,
+     0.9193373987167672
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9625,
+     "p_design_wilson": [
+      0.9585951976713952,
+      0.9660495907866707
+     ],
+     "p_test": 0.914,
+     "p_test_wilson": [
+      0.9083446389516421,
+      0.9193373987167672
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9625,
+     "p_design_wilson": [
+      0.9585951976713952,
+      0.9660495907866707
+     ],
+     "p_test": 0.914,
+     "p_test_wilson": [
+      0.9083446389516421,
+      0.9193373987167672
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "shared",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9958,
+    "p_design_wilson": [
+     0.9943280731304939,
+     0.9968911400965529
+    ],
+    "p_test": 0.6971,
+    "p_test_wilson": [
+     0.6880192806540832,
+     0.7060293416271812
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9958,
+    "p_design_wilson": [
+     0.9943280731304939,
+     0.9968911400965529
+    ],
+    "p_test": 0.6971,
+    "p_test_wilson": [
+     0.6880192806540832,
+     0.7060293416271812
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 480.0,
+   "test_optimal_conservative_kWp": 480.0,
+   "extended": {
+    "point": {
+     "size_kWp": 696.0,
+     "p_design": 0.9296,
+     "p_design_wilson": [
+      0.9244192065885453,
+      0.9344508498905577
+     ],
+     "p_test": 0.5441,
+     "p_test_wilson": [
+      0.5343231175638425,
+      0.5538430125356184
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 696.0,
+     "p_design": 0.9296,
+     "p_design_wilson": [
+      0.9244192065885453,
+      0.9344508498905577
+     ],
+     "p_test": 0.5441,
+     "p_test_wilson": [
+      0.5343231175638425,
+      0.5538430125356184
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 480.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9686,
+    "p_design_wilson": [
+     0.9649978080107344,
+     0.9718422954951027
+    ],
+    "p_test": 0.9138,
+    "p_test_wilson": [
+     0.9081389374687758,
+     0.9191432538046245
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9686,
+    "p_design_wilson": [
+     0.9649978080107344,
+     0.9718422954951027
+    ],
+    "p_test": 0.9138,
+    "p_test_wilson": [
+     0.9081389374687758,
+     0.9191432538046245
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9686,
+     "p_design_wilson": [
+      0.9649978080107344,
+      0.9718422954951027
+     ],
+     "p_test": 0.9138,
+     "p_test_wilson": [
+      0.9081389374687758,
+      0.9191432538046245
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9686,
+     "p_design_wilson": [
+      0.9649978080107344,
+      0.9718422954951027
+     ],
+     "p_test": 0.9138,
+     "p_test_wilson": [
+      0.9081389374687758,
+      0.9191432538046245
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9996,
+    "p_design_wilson": [
+     0.9989718550532698,
+     0.9998444396789459
+    ],
+    "p_test": 0.834,
+    "p_test_wilson": [
+     0.8265792317492973,
+     0.8411642479155546
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9996,
+    "p_design_wilson": [
+     0.9989718550532698,
+     0.9998444396789459
+    ],
+    "p_test": 0.834,
+    "p_test_wilson": [
+     0.8265792317492973,
+     0.8411642479155546
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 546.0,
+   "test_optimal_conservative_kWp": 540.0,
+   "extended": {
+    "point": {
+     "size_kWp": 696.0,
+     "p_design": 0.9843,
+     "p_design_wilson": [
+      0.9816708837515171,
+      0.986557161762518
+     ],
+     "p_test": 0.6448,
+     "p_test_wilson": [
+      0.6353659832739258,
+      0.6541228067125131
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 696.0,
+     "p_design": 0.9843,
+     "p_design_wilson": [
+      0.9816708837515171,
+      0.986557161762518
+     ],
+     "p_test": 0.6448,
+     "p_test_wilson": [
+      0.6353659832739258,
+      0.6541228067125131
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 546.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9661,
+    "p_design_wilson": [
+     0.9623701317807704,
+     0.9694718917874555
+    ],
+    "p_test": 0.9783,
+    "p_test_wilson": [
+     0.9752552118456308,
+     0.9809774418181376
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9661,
+    "p_design_wilson": [
+     0.9623701317807704,
+     0.9694718917874555
+    ],
+    "p_test": 0.9783,
+    "p_test_wilson": [
+     0.9752552118456308,
+     0.9809774418181376
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9661,
+     "p_design_wilson": [
+      0.9623701317807704,
+      0.9694718917874555
+     ],
+     "p_test": 0.9783,
+     "p_test_wilson": [
+      0.9752552118456308,
+      0.9809774418181376
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9661,
+     "p_design_wilson": [
+      0.9623701317807704,
+      0.9694718917874555
+     ],
+     "p_test": 0.9783,
+     "p_test_wilson": [
+      0.9752552118456308,
+      0.9809774418181376
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "TL_continuous",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9039,
+    "p_design_wilson": [
+     0.897967249043879,
+     0.9095225456765812
+    ],
+    "p_test": 0.8379,
+    "p_test_wilson": [
+     0.8305470302648224,
+     0.8449934541027029
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9039,
+     "p_design_wilson": [
+      0.897967249043879,
+      0.9095225456765812
+     ],
+     "p_test": 0.8379,
+     "p_test_wilson": [
+      0.8305470302648224,
+      0.8449934541027029
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9592,
+    "p_design_wilson": [
+     0.9551429963417847,
+     0.9629043265986347
+    ],
+    "p_test": 0.6971,
+    "p_test_wilson": [
+     0.6880192806540832,
+     0.7060293416271812
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9592,
+    "p_design_wilson": [
+     0.9551429963417847,
+     0.9629043265986347
+    ],
+    "p_test": 0.6971,
+    "p_test_wilson": [
+     0.6880192806540832,
+     0.7060293416271812
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 480.0,
+   "test_optimal_conservative_kWp": 480.0,
+   "extended": {
+    "point": {
+     "size_kWp": 624.0,
+     "p_design": 0.903,
+     "p_design_wilson": [
+      0.897043520237829,
+      0.9086469657050912
+     ],
+     "p_test": 0.619,
+     "p_test_wilson": [
+      0.6094376220537608,
+      0.6284709829765306
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 618.0,
+     "p_design": 0.9105,
+     "p_design_wilson": [
+      0.9047461203641585,
+      0.915938605391595
+     ],
+     "p_test": 0.6274,
+     "p_test_wilson": [
+      0.6178762312413278,
+      0.6368259223793372
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 480.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9647,
+    "p_design_wilson": [
+     0.9609009181067916,
+     0.9681421806963721
+    ],
+    "p_test": 0.9138,
+    "p_test_wilson": [
+     0.9081389374687758,
+     0.9191432538046245
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9647,
+    "p_design_wilson": [
+     0.9609009181067916,
+     0.9681421806963721
+    ],
+    "p_test": 0.9138,
+    "p_test_wilson": [
+     0.9081389374687758,
+     0.9191432538046245
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9647,
+     "p_design_wilson": [
+      0.9609009181067916,
+      0.9681421806963721
+     ],
+     "p_test": 0.9138,
+     "p_test_wilson": [
+      0.9081389374687758,
+      0.9191432538046245
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9647,
+     "p_design_wilson": [
+      0.9609009181067916,
+      0.9681421806963721
+     ],
+     "p_test": 0.9138,
+     "p_test_wilson": [
+      0.9081389374687758,
+      0.9191432538046245
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 546.0,
+    "p_design": 0.9006,
+    "p_design_wilson": [
+     0.8945809856531538,
+     0.9063113435496596
+    ],
+    "p_test": 0.7513,
+    "p_test_wilson": [
+     0.742732287881173,
+     0.7596747074475015
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 540.0,
+    "p_design": 0.9193,
+    "p_design_wilson": [
+     0.9137990532477611,
+     0.9244789138883838
+    ],
+    "p_test": 0.773,
+    "p_test_wilson": [
+     0.7646857770434163,
+     0.7811045521437232
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 480.0,
+   "test_optimal_conservative_kWp": 480.0,
+   "extended": {
+    "point": {
+     "size_kWp": 546.0,
+     "p_design": 0.9006,
+     "p_design_wilson": [
+      0.8945809856531538,
+      0.9063113435496596
+     ],
+     "p_test": 0.7513,
+     "p_test_wilson": [
+      0.742732287881173,
+      0.7596747074475015
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 540.0,
+     "p_design": 0.9193,
+     "p_design_wilson": [
+      0.9137990532477611,
+      0.9244789138883838
+     ],
+     "p_test": 0.773,
+     "p_test_wilson": [
+      0.7646857770434163,
+      0.7811045521437232
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 480.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9783,
+    "p_design_wilson": [
+     0.9752552118456308,
+     0.9809774418181376
+    ],
+    "p_test": 0.9138,
+    "p_test_wilson": [
+     0.9081389374687758,
+     0.9191432538046245
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9783,
+    "p_design_wilson": [
+     0.9752552118456308,
+     0.9809774418181376
+    ],
+    "p_test": 0.9138,
+    "p_test_wilson": [
+     0.9081389374687758,
+     0.9191432538046245
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9783,
+     "p_design_wilson": [
+      0.9752552118456308,
+      0.9809774418181376
+     ],
+     "p_test": 0.9138,
+     "p_test_wilson": [
+      0.9081389374687758,
+      0.9191432538046245
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9783,
+     "p_design_wilson": [
+      0.9752552118456308,
+      0.9809774418181376
+     ],
+     "p_test": 0.9138,
+     "p_test_wilson": [
+      0.9081389374687758,
+      0.9191432538046245
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "independent",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9937,
+    "p_design_wilson": [
+     0.9919483693879063,
+     0.995072456691547
+    ],
+    "p_test": 0.7795,
+    "p_test_wilson": [
+     0.7712676768987079,
+     0.7875176601262206
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9937,
+    "p_design_wilson": [
+     0.9919483693879063,
+     0.995072456691547
+    ],
+    "p_test": 0.7795,
+    "p_test_wilson": [
+     0.7712676768987079,
+     0.7875176601262206
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 510.0,
+   "test_optimal_conservative_kWp": 504.0,
+   "extended": {
+    "point": {
+     "size_kWp": 696.0,
+     "p_design": 0.9313,
+     "p_design_wilson": [
+      0.9261748725326236,
+      0.936093878304055
+     ],
+     "p_test": 0.6166,
+     "p_test_wilson": [
+      0.6070271467085582,
+      0.6260833015816267
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 696.0,
+     "p_design": 0.9313,
+     "p_design_wilson": [
+      0.9261748725326236,
+      0.936093878304055
+     ],
+     "p_test": 0.6166,
+     "p_test_wilson": [
+      0.6070271467085582,
+      0.6260833015816267
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 510.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9839,
+    "p_design_wilson": [
+     0.9812407998354532,
+     0.9861875528885643
+    ],
+    "p_test": 0.9677,
+    "p_test_wilson": [
+     0.9640512153624751,
+     0.970989579365822
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9839,
+    "p_design_wilson": [
+     0.9812407998354532,
+     0.9861875528885643
+    ],
+    "p_test": 0.9677,
+    "p_test_wilson": [
+     0.9640512153624751,
+     0.970989579365822
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9839,
+     "p_design_wilson": [
+      0.9812407998354532,
+      0.9861875528885643
+     ],
+     "p_test": 0.9677,
+     "p_test_wilson": [
+      0.9640512153624751,
+      0.970989579365822
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9839,
+     "p_design_wilson": [
+      0.9812407998354532,
+      0.9861875528885643
+     ],
+     "p_test": 0.9677,
+     "p_test_wilson": [
+      0.9640512153624751,
+      0.970989579365822
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2021,
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9157,
+    "p_design_wilson": [
+     0.9100934628513413,
+     0.9209872691746435
+    ],
+    "p_test": 0.8217,
+    "p_test_wilson": [
+     0.8140746908825792,
+     0.8290782354892258
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9157,
+    "p_design_wilson": [
+     0.9100934628513413,
+     0.9209872691746435
+    ],
+    "p_test": 0.8217,
+    "p_test_wilson": [
+     0.8140746908825792,
+     0.8290782354892258
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9157,
+     "p_design_wilson": [
+      0.9100934628513413,
+      0.9209872691746435
+     ],
+     "p_test": 0.8217,
+     "p_test_wilson": [
+      0.8140746908825792,
+      0.8290782354892258
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9157,
+     "p_design_wilson": [
+      0.9100934628513413,
+      0.9209872691746435
+     ],
+     "p_test": 0.8217,
+     "p_test_wilson": [
+      0.8140746908825792,
+      0.8290782354892258
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9996,
+    "p_design_wilson": [
+     0.9989718550532698,
+     0.9998444396789459
+    ],
+    "p_test": 0.8825,
+    "p_test_wilson": [
+     0.8760411211680944,
+     0.8886651092864141
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9996,
+    "p_design_wilson": [
+     0.9989718550532698,
+     0.9998444396789459
+    ],
+    "p_test": 0.8825,
+    "p_test_wilson": [
+     0.8760411211680944,
+     0.8886651092864141
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 564.0,
+   "test_optimal_conservative_kWp": 564.0,
+   "extended": {
+    "point": {
+     "size_kWp": 696.0,
+     "p_design": 0.9834,
+     "p_design_wilson": [
+      0.9807037414036713,
+      0.9857249953328241
+     ],
+     "p_test": 0.6889,
+     "p_test_wilson": [
+      0.6797552175638137,
+      0.6978997025220859
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 696.0,
+     "p_design": 0.9834,
+     "p_design_wilson": [
+      0.9807037414036713,
+      0.9857249953328241
+     ],
+     "p_test": 0.6889,
+     "p_test_wilson": [
+      0.6797552175638137,
+      0.6978997025220859
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 564.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9836,
+    "p_design_wilson": [
+     0.9809184934445287,
+     0.9859100896869755
+    ],
+    "p_test": 0.9859,
+    "p_test_wilson": [
+     0.9833954249754898,
+     0.9880313916986166
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9836,
+    "p_design_wilson": [
+     0.9809184934445287,
+     0.9859100896869755
+    ],
+    "p_test": 0.9859,
+    "p_test_wilson": [
+     0.9833954249754898,
+     0.9880313916986166
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9836,
+     "p_design_wilson": [
+      0.9809184934445287,
+      0.9859100896869755
+     ],
+     "p_test": 0.9859,
+     "p_test_wilson": [
+      0.9833954249754898,
+      0.9880313916986166
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9836,
+     "p_design_wilson": [
+      0.9809184934445287,
+      0.9859100896869755
+     ],
+     "p_test": 0.9859,
+     "p_test_wilson": [
+      0.9833954249754898,
+      0.9880313916986166
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2021,
+    2022
+   ],
+   "test_years": [
+    2023
+   ],
+   "design": "TL_continuous",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9311,
+    "p_design_wilson": [
+     0.9259682788538728,
+     0.9359006255877969
+    ],
+    "p_test": 0.8578,
+    "p_test_wilson": [
+     0.8508171348191226,
+     0.8645080658517877
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9311,
+    "p_design_wilson": [
+     0.9259682788538728,
+     0.9359006255877969
+    ],
+    "p_test": 0.8578,
+    "p_test_wilson": [
+     0.8508171348191226,
+     0.8645080658517877
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9311,
+     "p_design_wilson": [
+      0.9259682788538728,
+      0.9359006255877969
+     ],
+     "p_test": 0.8578,
+     "p_test_wilson": [
+      0.8508171348191226,
+      0.8645080658517877
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9311,
+     "p_design_wilson": [
+      0.9259682788538728,
+      0.9359006255877969
+     ],
+     "p_test": 0.8578,
+     "p_test_wilson": [
+      0.8508171348191226,
+      0.8645080658517877
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 576.0,
+    "p_design": 0.9655,
+    "p_design_wilson": [
+     0.9617402766813848,
+     0.9689022077018145
+    ],
+    "p_test": 0.7795,
+    "p_test_wilson": [
+     0.7712676768987079,
+     0.7875176601262206
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 576.0,
+    "p_design": 0.9655,
+    "p_design_wilson": [
+     0.9617402766813848,
+     0.9689022077018145
+    ],
+    "p_test": 0.7795,
+    "p_test_wilson": [
+     0.7712676768987079,
+     0.7875176601262206
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 510.0,
+   "test_optimal_conservative_kWp": 504.0,
+   "extended": {
+    "point": {
+     "size_kWp": 636.0,
+     "p_design": 0.9031,
+     "p_design_wilson": [
+      0.8971461491885747,
+      0.9087442599518499
+     ],
+     "p_test": 0.6904,
+     "p_test_wilson": [
+      0.6812666862558864,
+      0.6993870817925801
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 630.0,
+     "p_design": 0.9082,
+     "p_design_wilson": [
+      0.9023827910074746,
+      0.9137037012056768
+     ],
+     "p_test": 0.6935,
+     "p_test_wilson": [
+      0.6843907420256815,
+      0.7024606451454228
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 510.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9745,
+    "p_design_wilson": [
+     0.9712233045423899,
+     0.9774122676162096
+    ],
+    "p_test": 0.9677,
+    "p_test_wilson": [
+     0.9640512153624751,
+     0.970989579365822
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9745,
+    "p_design_wilson": [
+     0.9712233045423899,
+     0.9774122676162096
+    ],
+    "p_test": 0.9677,
+    "p_test_wilson": [
+     0.9640512153624751,
+     0.970989579365822
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9745,
+     "p_design_wilson": [
+      0.9712233045423899,
+      0.9774122676162096
+     ],
+     "p_test": 0.9677,
+     "p_test_wilson": [
+      0.9640512153624751,
+      0.970989579365822
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9745,
+     "p_design_wilson": [
+      0.9712233045423899,
+      0.9774122676162096
+     ],
+     "p_test": 0.9677,
+     "p_test_wilson": [
+      0.9640512153624751,
+      0.970989579365822
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2022,
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "low_R_continuous",
+   "point": {
+    "size_kWp": 564.0,
+    "p_design": 0.9062,
+    "p_design_wilson": [
+     0.9003285971510492,
+     0.9117594311120133
+    ],
+    "p_test": 0.8002,
+    "p_test_wilson": [
+     0.792248317908244,
+     0.8079211210001049
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "conservative": {
+    "size_kWp": 564.0,
+    "p_design": 0.9062,
+    "p_design_wilson": [
+     0.9003285971510492,
+     0.9117594311120133
+    ],
+    "p_test": 0.8002,
+    "p_test_wilson": [
+     0.792248317908244,
+     0.8079211210001049
+    ],
+    "point_met": false,
+    "conservative_met": false
+   },
+   "test_optimal_point_kWp": 510.0,
+   "test_optimal_conservative_kWp": 504.0,
+   "extended": {
+    "point": {
+     "size_kWp": 564.0,
+     "p_design": 0.9062,
+     "p_design_wilson": [
+      0.9003285971510492,
+      0.9117594311120133
+     ],
+     "p_test": 0.8002,
+     "p_test_wilson": [
+      0.792248317908244,
+      0.8079211210001049
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 564.0,
+     "p_design": 0.9062,
+     "p_design_wilson": [
+      0.9003285971510492,
+      0.9117594311120133
+     ],
+     "p_test": 0.8002,
+     "p_test_wilson": [
+      0.792248317908244,
+      0.8079211210001049
+     ],
+     "point_met": false,
+     "conservative_met": false,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 510.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_startup",
+   "point": {
+    "size_kWp": 6.0,
+    "p_design": 0.9859,
+    "p_design_wilson": [
+     0.9833954249754898,
+     0.9880313916986166
+    ],
+    "p_test": 0.9677,
+    "p_test_wilson": [
+     0.9640512153624751,
+     0.970989579365822
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "conservative": {
+    "size_kWp": 6.0,
+    "p_design": 0.9859,
+    "p_design_wilson": [
+     0.9833954249754898,
+     0.9880313916986166
+    ],
+    "p_test": 0.9677,
+    "p_test_wilson": [
+     0.9640512153624751,
+     0.970989579365822
+    ],
+    "point_met": true,
+    "conservative_met": true
+   },
+   "test_optimal_point_kWp": 6.0,
+   "test_optimal_conservative_kWp": 6.0,
+   "extended": {
+    "point": {
+     "size_kWp": 6.0,
+     "p_design": 0.9859,
+     "p_design_wilson": [
+      0.9833954249754898,
+      0.9880313916986166
+     ],
+     "p_test": 0.9677,
+     "p_test_wilson": [
+      0.9640512153624751,
+      0.970989579365822
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "conservative": {
+     "size_kWp": 6.0,
+     "p_design": 0.9859,
+     "p_design_wilson": [
+      0.9833954249754898,
+      0.9880313916986166
+     ],
+     "p_test": 0.9677,
+     "p_test_wilson": [
+      0.9640512153624751,
+      0.970989579365822
+     ],
+     "point_met": true,
+     "conservative_met": true,
+     "at_upper_edge": false
+    },
+    "test_optimal_point_kWp": 6.0
+   }
+  },
+  {
+   "scheme": "common",
+   "design_years": [
+    2023
+   ],
+   "test_years": [
+    2024
+   ],
+   "design": "TL_continuous",
+   "point": null,
+   "conservative": null,
+   "test_optimal_point_kWp": null,
+   "test_optimal_conservative_kWp": null,
+   "extended": {
+    "point": null,
+    "conservative": null,
+    "test_optimal_point_kWp": null
+   }
+  }
+ ],
+ "shared_undefined_draws_by_year": {
+  "2021": 0,
+  "2022": 0,
+  "2023": 1,
+  "2024": 0
+ },
+ "note": "candidate set and rules of Table S15c; primary scheme = independent design/test month bootstraps"
+}

@@ -1,0 +1,14 @@
+# regression test against stored results; run by the authors with the plant records (not reproducible without them)
+# command: python tests\regression_plant_data.py
+# exit code: 0
+
+PASS beta-model central_702 1.6089378798175378
+PASS beta-model string_100 10.156105292637681
+PASS beta-model string_50 6.376024117565237
+PASS beta-model string_25 1.7791383676341122
+PASS beta-model string_100_cont 13.396464693041855
+PASS beta-model residential_5 0.025363852519797617
+PASS conserving uniform central_702 1.6089378798175356
+PASS conserving uniform central_per_array 0.0
+0 failure(s)
+

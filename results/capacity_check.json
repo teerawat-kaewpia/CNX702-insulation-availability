@@ -1,0 +1,14 @@
+{
+ "n_months_check": 43,
+ "slope_kW_per_kWp": 0.506,
+ "intercept_kW": 92.8,
+ "r": 0.499,
+ "k_per_kWp_median": 0.7,
+ "k_per_kWp_iqr": [
+  0.62,
+  0.732
+ ],
+ "log_vs_counter_kWh_median_abs_pct": 0.12,
+ "mean_connected_kWp_2017_2024": 438.8,
+ "months_full_702": 15
+}
