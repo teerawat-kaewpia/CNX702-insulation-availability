@@ -108,4 +108,4 @@ draws: `default_rng([1303, 99, i])`; protection-logic sensitivity: `default_rng(
 Code (`code/`): MIT licence, see `LICENSE`. Aggregated results (`results/`): Creative Commons Attribution 4.0 International (CC-BY-4.0), see `LICENSE-results`. The external benchmark data in `external_raw/` keep their own CC-BY-4.0 licences and attributions (see Contents).
 
 ## Logs
-logs/ holds the output of the unit tests, the consistency audit and the checksum verification run inside the package, and of the plant-data regression test and tests/verify_s18_variants.py run by the authors with the plant records.
+logs/ holds the output of the unit tests, the consistency audit and the checksum verification run on the code in this repository, and of the plant-data regression test and tests/verify_s18_variants.py run by the authors with the plant records.
