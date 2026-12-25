@@ -1,0 +1,177 @@
+Quantity,Value
+"Records
+days","262,356
+1,077"
+"Gap frequency: within-day gaps > 5 min (share of recorded intervals that follow a gap)
+≥ 30 min
+≥ 60 min","639 (0.24%)
+407
+349"
+Missing-time share: missing 5-min steps inside days (share of the within-day time spanned by the records),"26,612 (9.2%)"
+"Gaps ending in daylight
+gaps while the simulated central inverter was offline","346
+2"
+Share of available energy in records directly after a gap,0.30%
+"Days whose first record is at 00:00
+maximum available power at those records (share of rating)","978 of 1077
+0.0004"
+Recorded trips (event 3501) still active at the last record of a day,1
+"First grid connection of the day: n
+R_iso in the band 1.16–1.30 kΩ
+below 1.16 kΩ
+5th percentile / median (kΩ)","1065
+58
+12
+1.23 / 3.14"
+"Reconnection after a recorded trip on the same day: n
+R_iso in the band
+5th percentile / median (kΩ)","266
+80
+1.16 / 1.39"
+"Simulated as-built central inverter, V1 vs V0: nights still tripped at 00:00
+offline records that differ (all, daylight)","0
+0
+0"
+"V0 original: state cleared at midnight
+one-shot start-up test
+delays in records
+gaps ignored: median loss [5–95%] central 702 kWp / 100 kW string / 25 kW string (%)
+ratio of medians
+P(100 kW > central)","1.59 [0.77–2.88] / 14.35 [10.42–19.09] / 4.63 [1.51–8.82]
+9.00
+1.000"
+"V1 continuous-monitor state and delay carried over midnight: median loss [5–95%] central 702 kWp / 100 kW string / 25 kW string (%)
+ratio of medians
+P(100 kW > central)","1.59 [0.77–2.88] / 14.35 [10.42–19.09] / 4.63 [1.51–8.82]
+9.00
+1.000"
+"… paired change vs V0 (median, 95th percentile, maximum), percentage points: central / 100 kW / 25 kW / 100 kW continuous
+share of draws changed","+0.000
++0.003
++0.007 / +0.000
++0.000
++0.000 / +0.000
++0.000
++0.000 / +0.000
++0.009
++0.019
+44% / 0% / 0% / 53%"
+"V2 start-up qualification must hold during the restart delay: median loss [5–95%] central 702 kWp / 100 kW string / 25 kW string (%)
+ratio of medians
+P(100 kW > central)","1.59 [0.77–2.88] / 14.35 [10.42–19.09] / 4.63 [1.51–8.82]
+9.00
+1.000"
+"… paired change vs V0 (median, 95th percentile, maximum), percentage points: central / 100 kW / 25 kW / 100 kW continuous
+share of draws changed","+0.000
++0.000
++0.000 / +0.000
++0.000
++0.000 / +0.000
++0.000
++0.000 / +0.000
++0.000
++0.000
+0% / 0% / 0% / 0%"
+"V3 delays counted in elapsed time: median loss [5–95%] central 702 kWp / 100 kW string / 25 kW string (%)
+ratio of medians
+P(100 kW > central)","1.59 [0.77–2.88] / 14.35 [10.42–19.09] / 4.63 [1.51–8.82]
+9.00
+1.000"
+"… paired change vs V0 (median, 95th percentile, maximum), percentage points: central / 100 kW / 25 kW / 100 kW continuous
+share of draws changed","+0.000
++0.000
++0.000 / +0.000
++0.000
++0.000 / +0.000
++0.000
++0.000 / +0.000
++0.000
++0.000
+0% / 0% / 0% / 0%"
+"V4 state cleared after gaps ≥ 30 min: median loss [5–95%] central 702 kWp / 100 kW string / 25 kW string (%)
+ratio of medians
+P(100 kW > central)","1.59 [0.77–2.88] / 14.50 [10.55–19.26] / 4.71 [1.56–8.95]
+9.10
+1.000"
+"… paired change vs V0 (median, 95th percentile, maximum), percentage points: central / 100 kW / 25 kW / 100 kW continuous
+share of draws changed","+0.000
++0.000
++0.000 / +0.145
++0.239
++0.340 / +0.093
++0.184
++0.282 / -0.006
+-0.000
++0.000
+13% / 100% / 99% / 96%"
+"V5 = V1 + V2 + V3 (without V4): median loss [5–95%] central 702 kWp / 100 kW string / 25 kW string (%)
+ratio of medians
+P(100 kW > central)","1.59 [0.77–2.88] / 14.35 [10.42–19.09] / 4.63 [1.51–8.82]
+9.00
+1.000"
+"… paired change vs V0 (median, 95th percentile, maximum), percentage points: central / 100 kW / 25 kW / 100 kW continuous
+share of draws changed","+0.000
++0.003
++0.007 / +0.000
++0.000
++0.000 / +0.000
++0.000
++0.000 / +0.000
++0.009
++0.019
+44% / 0% / 0% / 53%"
+"V6 = V1 + V2 + V3 + V4 (all four): median loss [5–95%] central 702 kWp / 100 kW string / 25 kW string (%)
+ratio of medians
+P(100 kW > central)","1.59 [0.77–2.88] / 14.50 [10.55–19.26] / 4.71 [1.56–8.95]
+9.10
+1.000"
+"… paired change vs V0 (median, 95th percentile, maximum), percentage points: central / 100 kW / 25 kW / 100 kW continuous
+share of draws changed","+0.000
++0.000
++0.000 / +0.145
++0.239
++0.340 / +0.093
++0.184
++0.282 / -0.006
+-0.000
++0.000
+13% / 100% / 99% / 96%"
+"V0 original: compliance probability (1% target, 2024 leakage) at 468 / 474 / 480 kWp (1.16 kΩ continuous)
+6 / 12 kWp (36.7 kΩ start-up)
+6 kWp (36.7 kΩ continuous)","0.9212 / 0.9124 / 0.8989
+0.9125 / 0.4798
+0.7515"
+"V1 continuous-monitor state and delay carried over midnight: compliance probability (1% target, 2024 leakage) at 468 / 474 / 480 kWp (1.16 kΩ continuous)
+6 / 12 kWp (36.7 kΩ start-up)
+6 kWp (36.7 kΩ continuous)","0.9212 / 0.9124 / 0.8988
+0.9125 / 0.4798
+0.7515"
+"V2 start-up qualification must hold during the restart delay: compliance probability (1% target, 2024 leakage) at 468 / 474 / 480 kWp (1.16 kΩ continuous)
+6 / 12 kWp (36.7 kΩ start-up)
+6 kWp (36.7 kΩ continuous)","0.9212 / 0.9124 / 0.8989
+0.9125 / 0.4798
+0.7515"
+"V3 delays counted in elapsed time: compliance probability (1% target, 2024 leakage) at 468 / 474 / 480 kWp (1.16 kΩ continuous)
+6 / 12 kWp (36.7 kΩ start-up)
+6 kWp (36.7 kΩ continuous)","0.9212 / 0.9124 / 0.8989
+0.9125 / 0.4798
+0.7515"
+"V4 state cleared after gaps ≥ 30 min: compliance probability (1% target, 2024 leakage) at 468 / 474 / 480 kWp (1.16 kΩ continuous)
+6 / 12 kWp (36.7 kΩ start-up)
+6 kWp (36.7 kΩ continuous)","0.9212 / 0.9124 / 0.8989
+0.9087 / 0.4746
+0.7515"
+"V5 = V1 + V2 + V3 (without V4): compliance probability (1% target, 2024 leakage) at 468 / 474 / 480 kWp (1.16 kΩ continuous)
+6 / 12 kWp (36.7 kΩ start-up)
+6 kWp (36.7 kΩ continuous)","0.9212 / 0.9124 / 0.8988
+0.9125 / 0.4798
+0.7515"
+"V6 = V1 + V2 + V3 + V4 (all four): compliance probability (1% target, 2024 leakage) at 468 / 474 / 480 kWp (1.16 kΩ continuous)
+6 / 12 kWp (36.7 kΩ start-up)
+6 kWp (36.7 kΩ continuous)","0.9212 / 0.9124 / 0.8989
+0.9087 / 0.4746
+0.7515"
+"Restart delay 1 record(s) (5 min), conserving model, uniform allocation: loss V0 → V2 (re-qualification) → V3 (elapsed time), central / 100 kW / 25 kW start-up (%)",1.10 → 1.10 → 1.10 / 11.01 → 11.01 → 11.01 / 1.05 → 1.05 → 1.05
+"Restart delay 3 record(s) (15 min), conserving model, uniform allocation: loss V0 → V2 (re-qualification) → V3 (elapsed time), central / 100 kW / 25 kW start-up (%)",1.44 → 1.44 → 1.44 / 12.24 → 12.48 → 12.24 / 1.32 → 2.32 → 1.32
+"Restart delay 6 record(s) (30 min), conserving model, uniform allocation: loss V0 → V2 (re-qualification) → V3 (elapsed time), central / 100 kW / 25 kW start-up (%)",1.90 → 1.90 → 1.90 / 14.23 → 14.64 → 14.19 / 1.83 → 3.43 → 1.81
+"Restart delay 12 record(s) (60 min), conserving model, uniform allocation: loss V0 → V2 (re-qualification) → V3 (elapsed time), central / 100 kW / 25 kW start-up (%)",2.88 → 2.88 → 2.88 / 18.56 → 19.24 → 18.41 / 3.44 → 5.85 → 3.41

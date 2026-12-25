@@ -3,6 +3,7 @@ import numpy as np, pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 W = os.path.join(HERE, "..", "work"); R = os.path.join(HERE, "..", "results"); F = os.path.join(HERE, "..", "figures")
+OUTDIR = os.environ.get("CNX_OUT", "manuscript")   # build output folder (editor revision: manuscript_editor_r1)
 LAT, LON = 18.92, 98.93
 KWP_ARRAY, KWP_FULL = 78.0, 702.0
 

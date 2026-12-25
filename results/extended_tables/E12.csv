@@ -1,0 +1,24 @@
+Source,Content,Usable for external validation of R_iso dynamics?
+NREL PVDAQ / OEDI,"plant and inverter power, weather
+no documented R_iso or insulation-event field",no
+PV-Fault-DS226 (Zenodo 10.5281/zenodo.19259504),"12-day laboratory testbed, Douala
+induced short/open circuit, series-resistive degradation, shading",no (no earth-leakage measurement)
+"Roy et al. 2024, IEEE Trans. Reliab. (46 string inverters, Miami)","insulation-resistance alerts attributed to humidity
+data not public",qualitative consistency only
+Buerhop et al. 2021–2024,"module and inverter ground impedance against humidity, Germany
+data not public",qualitative consistency only
+"DuraMAT Data Hub, Zenodo PV reliability collections
+review of open PV reliability data sets","module performance, I–V curves, failure and degradation data",no (no inverter R_iso time series)
+"Lin et al. 2025, Sci. Data (rooftop PV, Hong Kong, 10.1038/s41597-025-04397-y)",system power and energy from SolarEdge/SMA monitoring,no (no R_iso or insulation events)
+"ERA5 reanalysis (Copernicus, open)",hourly humidity forcing of the memory model at any site,"open forcing
+used in the memory model and its 2024 holdout"
+"METAR, Chiang Mai International Airport (VTCC), Iowa Environmental Mesonet (open)","half-hourly temperature, dew point, relative humidity, 2017–2024",yes for the humidity input (Extended Table E17)
+"NASA POWER hourly (CERES SYN1deg irradiance, MERRA-2 meteorology, open)","hourly global horizontal irradiance, Dec 2020–2024",yes for the available-power baseline (Extended Table E20)
+"Ketjoy et al. 2022, PLOS ONE (flooded thin-film plant, Thailand), Supporting data S2",paired dry/wet R_iso of 14 modules (one-off tests),partial: moisture activation and its spread among units (Extended Tables E13 and E40)
+"Two-Site Solar PV Inverter & Weather Dataset (Romania, CC-BY-4.0)","5-min AC/DC power and inverter status of two 50 kW string inverters, hourly modelled weather",partial: start-up sequence and insulation-test status vs humidity (Extended Tables E13 and E40)
+"BR-PVGen (Brazil, Zenodo 10.5281/zenodo.21511487)
+IEA PVPS Task 13 module data","15-min inverter power of 51 plants
+module I–V and temperature","no (no R_iso, would test only the available-power model, not used)"
+"Buerhop et al. 2022 (Prog. Photovolt.)
+Poulek et al. 2026 (Sustainability)","inverter ground impedance vs humidity
+dry/wet module R_iso",no (data on request only)

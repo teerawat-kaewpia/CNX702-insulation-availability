@@ -1,0 +1,44 @@
+Monitor,P_b (kWp),Pr(L ≤ 1%),Wilson 95%,p ≥ 0.90,Wilson lower ≥ 0.90
+"36.7 kΩ class, continuous",6,0.7515,"[0.7429, 0.7599]",no,no
+"36.7 kΩ class, continuous",12,0.2293,"[0.2212, 0.2376]",no,no
+"36.7 kΩ class, continuous",18,0.0261,"[0.0232, 0.0294]",no,no
+"36.7 kΩ class, start-up check",6,0.9125,"[0.9068, 0.9179]",yes,yes
+"36.7 kΩ class, start-up check",12,0.4798,"[0.4700, 0.4896]",no,no
+"36.7 kΩ class, start-up check",18,0.1760,"[0.1687, 0.1836]",no,no
+"1.16 kΩ, continuous",360,0.9971,"[0.9958, 0.9980]",yes,yes
+"1.16 kΩ, continuous",366,0.9953,"[0.9938, 0.9965]",yes,yes
+"1.16 kΩ, continuous",372,0.9959,"[0.9944, 0.9970]",yes,yes
+"1.16 kΩ, continuous",378,0.9953,"[0.9938, 0.9965]",yes,yes
+"1.16 kΩ, continuous",384,0.9938,"[0.9921, 0.9952]",yes,yes
+"1.16 kΩ, continuous",390,0.9931,"[0.9913, 0.9945]",yes,yes
+"1.16 kΩ, continuous",396,0.9891,"[0.9869, 0.9910]",yes,yes
+"1.16 kΩ, continuous",402,0.9895,"[0.9873, 0.9913]",yes,yes
+"1.16 kΩ, continuous",408,0.9840,"[0.9813, 0.9863]",yes,yes
+"1.16 kΩ, continuous",414,0.9829,"[0.9802, 0.9853]",yes,yes
+"1.16 kΩ, continuous",420,0.9792,"[0.9762, 0.9818]",yes,yes
+"1.16 kΩ, continuous",426,0.9762,"[0.9730, 0.9790]",yes,yes
+"1.16 kΩ, continuous",432,0.9688,"[0.9652, 0.9720]",yes,yes
+"1.16 kΩ, continuous",438,0.9647,"[0.9609, 0.9681]",yes,yes
+"1.16 kΩ, continuous",444,0.9559,"[0.9517, 0.9598]",yes,yes
+"1.16 kΩ, continuous",450,0.9491,"[0.9446, 0.9532]",yes,yes
+"1.16 kΩ, continuous",456,0.9436,"[0.9389, 0.9480]",yes,yes
+"1.16 kΩ, continuous",462,0.9309,"[0.9258, 0.9357]",yes,yes
+"1.16 kΩ, continuous",468,0.9212,"[0.9158, 0.9263]",yes,yes
+"1.16 kΩ, continuous",474,0.9124,"[0.9067, 0.9178]",yes,yes
+"1.16 kΩ, continuous",480,0.8989,"[0.8928, 0.9047]",no,no
+"1.16 kΩ, continuous",486,0.8869,"[0.8805, 0.8930]",no,no
+"1.16 kΩ, continuous",492,0.8780,"[0.8714, 0.8843]",no,no
+"1.16 kΩ, continuous",498,0.8620,"[0.8551, 0.8686]",no,no
+"1.16 kΩ, continuous",504,0.8458,"[0.8386, 0.8527]",no,no
+"1.16 kΩ, continuous",510,0.8272,"[0.8197, 0.8345]",no,no
+"1.16 kΩ, continuous",516,0.8190,"[0.8113, 0.8264]",no,no
+"1.16 kΩ, continuous",522,0.8078,"[0.8000, 0.8154]",no,no
+"1.16 kΩ, continuous",528,0.7926,"[0.7845, 0.8004]",no,no
+"1.16 kΩ, continuous",534,0.7811,"[0.7729, 0.7891]",no,no
+"1.16 kΩ, continuous",540,0.7693,"[0.7609, 0.7775]",no,no
+"1.16 kΩ, continuous",546,0.7567,"[0.7482, 0.7650]",no,no
+"1.16 kΩ, continuous",552,0.7364,"[0.7277, 0.7449]",no,no
+"1.16 kΩ, continuous",558,0.7293,"[0.7205, 0.7379]",no,no
+"1.16 kΩ, continuous",564,0.7234,"[0.7145, 0.7321]",no,no
+"1.16 kΩ, continuous",570,0.7126,"[0.7036, 0.7214]",no,no
+"1.16 kΩ, continuous",576,0.6986,"[0.6895, 0.7075]",no,no

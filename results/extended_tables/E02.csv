@@ -1,0 +1,11 @@
+Metric,Value
+Hours,5510
+RH bias ERA5 − station (pp),-7.31
+RH correlation,0.848
+RH RMSE (pp),13.95
+"RH bias, station RH < 99% (pp)",-3.32
+"RH correlation, station RH < 99%",0.768
+12-h mean RH correlation,0.865
+Air temperature bias (K),-0.09
+Air temperature correlation,0.868
+Share of hours with station RH ≥ 99%,0.474

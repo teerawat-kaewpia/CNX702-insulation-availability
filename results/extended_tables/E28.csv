@@ -1,0 +1,15 @@
+Quantity,Distribution
+Capacity-scaling exponent β (Eq. 1 model),"U(0, 1.5)"
+"Allocation concentration α (conserving model, Eq. 4)",log-uniform on 0.1–100
+"Inverter-internal conductance G₀
+string G₀,b","U(0, 1.62) µS, independent"
+Central trip resistance R_b,"U(1.16, 1.48) kΩ"
+"String voltage class V_max
+trip resistance R_b","V_max ∈ {1000, 1100} V, equiprobable
+R_b log-uniform on V_max/30 mA to 100 kΩ (sizing, Extended Table E34: V_max = 1100 V)"
+DC/AC ratio (string),"U(1.1, 1.4)"
+"Restart delay d (central, string)","{0, 1} step, equiprobable"
+Available-power baseline,"b1, b2, b3, equiprobable"
+Weather and leakage record,"calendar-month block bootstrap stratified by calendar month (months re-weighted, series not re-ordered), Dec 2020–2024"
+Block position (conserving model),random offset of the block grid
+"Full-plant extrapolation exponent β_ext (conserving model, Eq. 4, sizing, Extended Table E34)","U(0.5, 1.5)"

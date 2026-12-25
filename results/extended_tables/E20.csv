@@ -1,0 +1,12 @@
+Record set,Days,Energy (MWh),Trip loss (kWh),Dew-gated loss (kWh),Loss (% of actual)
+"Common timestamps: on-site b2, on-site events","1,058","1,567.9","2,784",731,0.224
+"Common timestamps: satellite baseline, on-site events","1,058","1,567.9","3,505","1,037",0.290
+"Common timestamps: satellite baseline, satellite events","1,058","1,567.9","3,701","2,612",0.403
+Main records (pyranometer available),"1,060","1,568.7","3,701","2,612",0.402
+Pyranometer gaps,475,484.2,187,262,0.093
+All records,"1,091","2,052.9","3,888","2,873",0.329
+"Pyranometer gaps, 2020",6,9.7,0,0,0.000
+"Pyranometer gaps, 2021",247,301.4,20,3,0.008
+"Pyranometer gaps, 2022",103,81.9,7,15,0.027
+"Pyranometer gaps, 2023",27,12.2,0,0,0.000
+"Pyranometer gaps, 2024",92,78.9,160,244,0.512

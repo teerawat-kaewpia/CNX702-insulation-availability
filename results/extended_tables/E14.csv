@@ -1,0 +1,28 @@
+Specification,Split,Test year,Training years,Inner selection of t_m,t_m chosen (h),Out-of-sample R²
+hour,loyo,2021,"2022, 2023, 2024",leave-one-year-out,12,0.528
+hour,loyo,2022,"2021, 2023, 2024",leave-one-year-out,12,0.626
+hour,loyo,2023,"2021, 2022, 2024",leave-one-year-out,12,0.474
+hour,loyo,2024,"2021, 2022, 2023",leave-one-year-out,12,0.592
+hour,loyo,mean,,,,0.555
+hour,forward,2022,2021,blocked CV by calendar quarter (trend term dropped inside one year),6,0.616
+hour,forward,2023,"2021, 2022",leave-one-year-out,6,0.444
+hour,forward,2024,"2021, 2022, 2023",leave-one-year-out,12,0.592
+hour,forward,mean,,,,0.551
+hour+trend,loyo,2021,"2022, 2023, 2024",leave-one-year-out,6,0.544
+hour+trend,loyo,2022,"2021, 2023, 2024",leave-one-year-out,6,0.625
+hour+trend,loyo,2023,"2021, 2022, 2024",leave-one-year-out,12,0.489
+hour+trend,loyo,2024,"2021, 2022, 2023",leave-one-year-out,12,0.580
+hour+trend,loyo,mean,,,,0.559
+hour+trend,forward,2022,2021,blocked CV by calendar quarter (trend term dropped inside one year),6,0.597
+hour+trend,forward,2023,"2021, 2022",leave-one-year-out,12,0.480
+hour+trend,forward,2024,"2021, 2022, 2023",leave-one-year-out,12,0.580
+hour+trend,forward,mean,,,,0.552
+hour+trend+weather,loyo,2021,"2022, 2023, 2024",leave-one-year-out,1,0.564
+hour+trend+weather,loyo,2022,"2021, 2023, 2024",leave-one-year-out,3,0.653
+hour+trend+weather,loyo,2023,"2021, 2022, 2024",leave-one-year-out,6,0.522
+hour+trend+weather,loyo,2024,"2021, 2022, 2023",leave-one-year-out,6,0.624
+hour+trend+weather,loyo,mean,,,,0.591
+hour+trend+weather,forward,2022,2021,blocked CV by calendar quarter (trend term dropped inside one year),6,0.642
+hour+trend+weather,forward,2023,"2021, 2022",leave-one-year-out,12,0.530
+hour+trend+weather,forward,2024,"2021, 2022, 2023",leave-one-year-out,6,0.624
+hour+trend+weather,forward,mean,,,,0.599

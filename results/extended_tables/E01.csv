@@ -1,0 +1,10 @@
+Quantity,Value
+CSV files scanned,"1,441"
+5-min records with a ground-fault-detector input channel (by year),"2017: 17,564, 2018: 74,896, 2019: 32,241"
+States of the ground-fault-detector input (DInGfdi),"On: 92,458, 2: 32,243"
+States of the insulation-monitor switch channel (IsoSmidSwI),"0: 124,701"
+Operating minutes in 2024 with PV+ and PV− to earth voltages,"209,932"
+Share of minutes with a pole within 20 V of earth,0.00%
+Share of minutes with a pole within 5% of V_pv of earth,0.00%
+Earth-potential point s* (0.1 / 1 / 50 / 99 / 99.9th percentile),0.246 / 0.284 / 0.468 / 0.520 / 0.555
+Median PV+ / PV− to earth voltage (V),336 / -287

@@ -1,0 +1,7 @@
+Monitor,Leakage,0.5%: q50,q90,q95,1%: q50,q90,q95,2%: q50,q90,q95
+"1.16 kΩ, continuous",2024,480,360,360,570,480,360,570,570,480
+"1.16 kΩ, continuous",2030_r_mid,180,180,150,240,180,180,360,240,240
+"36.7 kΩ class, continuous",2024,6,no feasible block size,no feasible block size,6,no feasible block size,no feasible block size,6,6,6
+"36.7 kΩ class, continuous",2030_r_mid,no feasible block size,no feasible block size,no feasible block size,no feasible block size,no feasible block size,no feasible block size,no feasible block size,no feasible block size,no feasible block size
+"36.7 kΩ class, start-up check",2024,6,no feasible block size,no feasible block size,6,6,no feasible block size,12,6,6
+"36.7 kΩ class, start-up check",2030_r_mid,no feasible block size,no feasible block size,no feasible block size,no feasible block size,no feasible block size,no feasible block size,6,no feasible block size,no feasible block size

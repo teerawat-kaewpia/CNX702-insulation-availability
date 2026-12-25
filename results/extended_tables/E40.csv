@@ -1,0 +1,85 @@
+Quantity,Value
+Modules with R_wet < R_dry,100% of 14
+Moisture activation ratio R_dry/R_wet: median (range),2.85 (1.33–22.50)
+Median R_dry / R_wet (MΩ),60.0 / 22.5
+"Max/min conductance between modules, wet / dry",30 / 8
+Dirichlet α matching share variance: wet conductance [90% bootstrap],"0.61 [0.30, 1.31]"
+… moisture-activated conductance G_wet − G_dry [90%],"0.48 [0.21, 1.12]"
+… dry conductance,1.42
+Share of moisture-activated conductance in the 3 leakiest modules,68%
+"Dimensionless concentration, wet conductance: HHI
+normalised HHI
+N_eff (of K = 14)
+f_eff = N_eff/K [90% bootstrap]","0.162
+0.098
+6.2
+0.44 [0.30, 0.61]"
+"Dimensionless concentration, moisture-activated conductance: HHI
+normalised HHI
+N_eff (of K = 14)
+f_eff = N_eff/K [90% bootstrap]","0.183
+0.120
+5.5
+0.39 [0.24, 0.58]"
+"Dimensionless concentration, dry conductance: HHI
+normalised HHI
+N_eff (of K = 14)
+f_eff = N_eff/K","0.113
+0.044
+8.9
+0.63"
+"For orientation only, conserving-model prior (K = 117), α = 0.1 / 1 / 10 / 100: f_eff implied by the expected HHI, 1/(K·E[HHI])",0.099 / 0.504 / 0.910 / 0.990
+"… expected f_eff, E[1/(K·HHI)] (Monte Carlo, 4,000 Dirichlet draws per α)",0.106 / 0.508 / 0.910 / 0.990
+"Romania: days analysed, site A / B",532 / 389
+"Romania: mornings with the insulation-test status caught, A / B",29 / 23
+"Romania: median start-sequence duration, A / B (min)",20 / 20
+"Romania, τ = 12 h: start-duration factor per 10 percentage points of RH
+main 95% CI: moving-block bootstrap (blocks of 14 consecutive daily observations within site, 2,000 resamples, 93% of blocks span exactly 14 calendar days, maximum 20)","1.052 [1.030, 1.072]"
+"… sensitivity: pooled Newey–West (7-day lags, series ordered by site and day) 95% CI
+p","[1.032, 1.073]
+4.2e-07"
+"… per site (HAC): factor (p), A / B",1.059 (4.2e-05) / 1.037 (0.005)
+"… effect on D at a 20 min baseline: (20 + 5)·factor − 25 (min) [block-bootstrap 95% CI, Newey–West 95% CI]","1.3 [0.7, 1.8, 0.8, 1.8]"
+"… sunrise-referenced RH_12 (one hour before the sunrise hour, 5–7 h local): factor [HAC 95% CI]","1.051 [1.030, 1.072]"
+"Romania, τ = 1 h: start-duration factor per 10 percentage points of RH (p)
+insulation-status OR per 10 percentage points of RH (p)
+cross-site R² controls → +RH (A→B, B→A)
+insulation-status AUC (A→B, B→A)","1.041 (9.7e-06)
+1.06 (0.64)
+0.111 → 0.128, 0.154 → 0.176
+0.41, 0.45"
+"Romania, τ = 3 h: start-duration factor per 10 percentage points of RH (p)
+insulation-status OR per 10 percentage points of RH (p)
+cross-site R² controls → +RH (A→B, B→A)
+insulation-status AUC (A→B, B→A)","1.043 (4.1e-06)
+1.07 (0.60)
+0.111 → 0.125, 0.154 → 0.179
+0.41, 0.45"
+"Romania, τ = 6 h: start-duration factor per 10 percentage points of RH (p)
+insulation-status OR per 10 percentage points of RH (p)
+cross-site R² controls → +RH (A→B, B→A)
+insulation-status AUC (A→B, B→A)","1.047 (1.1e-06)
+1.08 (0.55)
+0.111 → 0.126, 0.154 → 0.181
+0.43, 0.44"
+"Romania, τ = 12 h: start-duration factor per 10 percentage points of RH (p)
+insulation-status OR per 10 percentage points of RH (p)
+cross-site R² controls → +RH (A→B, B→A)
+insulation-status AUC (A→B, B→A)","1.052 (2.4e-07)
+1.09 (0.50)
+0.111 → 0.127, 0.154 → 0.184
+0.43, 0.44"
+"Romania, τ = 24 h: start-duration factor per 10 percentage points of RH (p)
+insulation-status OR per 10 percentage points of RH (p)
+cross-site R² controls → +RH (A→B, B→A)
+insulation-status AUC (A→B, B→A)","1.057 (2.2e-07)
+1.10 (0.48)
+0.111 → 0.126, 0.154 → 0.185
+0.43, 0.46"
+"Romania, τ = 48 h: start-duration factor per 10 percentage points of RH (p)
+insulation-status OR per 10 percentage points of RH (p)
+cross-site R² controls → +RH (A→B, B→A)
+insulation-status AUC (A→B, B→A)","1.060 (1.3e-06)
+1.13 (0.45)
+0.111 → 0.126, 0.154 → 0.181
+0.43, 0.47"

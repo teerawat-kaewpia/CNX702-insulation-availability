@@ -1,0 +1,44 @@
+Variant,Dew-gated days / fitting records,Dew-gated loss (kWh) / Δk,Total (kWh) / accuracy,Loss b2 (% of actual),Loss b1 / b2 / b3 (%)
+Dew-gate multiplier m = 1.0: threshold 1.30 kΩ,80,242,"3,288",0.207,0.240 / 0.207 / 0.234
+Dew-gate multiplier m = 1.25: threshold 1.62 kΩ,179,346,"3,392",0.214,0.247 / 0.214 / 0.242
+Dew-gate multiplier m = 1.5 (main): threshold 1.95 kΩ,241,750,"3,796",0.239,0.274 / 0.239 / 0.270
+Dew-gate multiplier m = 2.0: threshold 2.60 kΩ,299,827,"3,873",0.244,0.279 / 0.244 / 0.276
+Dew-gate multiplier m = 3.0: threshold 3.90 kΩ,343,"2,247","5,293",0.334,0.371 / 0.334 / 0.366
+Dew-gate multiplier no R_iso condition (conditional upper estimate): threshold –,565,"3,016","6,062",0.382,0.422 / 0.382 / 0.417
+"Baseline b2 as published (normal records: code 0 or 3601, P_ac > 1 kW): fitting records
+days with a fitted k
+median change of daily k vs published
+nRMSE / MBE on normal operation (%)","28,046
+830",+0.00%,10.7 / +0.01,0.239,–
+"… without warning-active (3601) records: fitting records
+days with a fitted k
+median change of daily k vs published
+nRMSE / MBE on normal operation (%)","21,364
+687",+0.00%,10.7 / -0.14,0.242,–
+"… same variant, coverage of the main event loss: own refitted daily coefficient / running median of refitted coefficients / published fallback
+days on which both fits have an own coefficient (n days)
+loss on those days, variant vs main (%)",687 days,56.5% own / 38.8% median / 4.7% fallback,56.5% on common days,0.1646 vs 0.1647,–
+"… without days containing any trip or other event: fitting records
+days with a fitted k
+median change of daily k vs published
+nRMSE / MBE on normal operation (%)","21,015
+621",+0.00%,10.7 / +0.07,0.242,–
+"… same variant, coverage of the main event loss: own refitted daily coefficient / running median of refitted coefficients / published fallback
+days on which both fits have an own coefficient (n days)
+loss on those days, variant vs main (%)",621 days,11.7% own / 81.3% median / 7.0% fallback,11.7% on common days,0.0401 vs 0.0401,–
+"… without both: fitting records
+days with a fitted k
+median change of daily k vs published
+nRMSE / MBE on normal operation (%)","16,796
+532",+0.00%,10.6 / -0.09,0.242,–
+"… same variant, coverage of the main event loss: own refitted daily coefficient / running median of refitted coefficients / published fallback
+days on which both fits have an own coefficient (n days)
+loss on those days, variant vs main (%)",532 days,10.9% own / 81.0% median / 8.1% fallback,10.9% on common days,0.0408 vs 0.0409,–
+"… without the top 1% of P_ac per capacity level: fitting records
+days with a fitted k
+median change of daily k vs published
+nRMSE / MBE on normal operation (%)","25,527
+827",+0.00%,10.8 / -0.04,0.237,–
+"… same variant, coverage of the main event loss: own refitted daily coefficient / running median of refitted coefficients / published fallback
+days on which both fits have an own coefficient (n days)
+loss on those days, variant vs main (%)",827 days,83.5% own / 16.5% median / 0.0% fallback,83.5% on common days,0.2141 vs 0.2164,–

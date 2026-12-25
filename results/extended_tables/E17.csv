@@ -1,0 +1,11 @@
+"Forcing, validation",t_m = 1,t_m = 3,t_m = 6,t_m = 12,t_m = 24,t_m = 48,t_m = 168
+"ERA5, leave-one-year-out",0.488,0.524,0.549,0.555,0.542,0.515,0.443
+"ERA5, 2024 holdout",0.517,0.560,0.587,0.592,0.583,0.565,0.508
+"METAR, leave-one-year-out",0.608,0.643,0.656,0.643,0.614,0.577,0.503
+"METAR, 2024 holdout",0.639,0.668,0.671,0.653,0.624,0.592,0.527
+"ERA5, t_m selected on 2021–2023 only → strict 2024 holdout",t_m = 12 h: R² 0.592,,,,,,
+"METAR, t_m selected on 2021–2023 only → strict 2024 holdout",t_m = 6 h: R² 0.671,,,,,,
+"ERA5, two-time-constant model","R² 0.596
+b_fast 0.131, b_slow -0.037",,,,,,
+"METAR, two-time-constant model","R² 0.676
+b_fast 0.133, b_slow -0.029",,,,,,

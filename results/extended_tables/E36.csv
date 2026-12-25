@@ -1,0 +1,41 @@
+Month weights,Design years → test year,Monitor,"Size selected, point rule (kWp)","P(loss ≤ 1%), design years","P(loss ≤ 1%), test year [Wilson 95%]",Conservative rule: size: test P [Wilson],Size admitted by the test year (kWp)
+independent (main),2021–2023 → 2024,1.16 kΩ continuous,576,0.996,"0.697 [0.688, 0.706]","576: 0.697 [0.688, 0.706]",480
+independent (main),2021–2023 → 2024,36.7 kΩ start-up,6,0.969,"0.914 [0.908, 0.919] ✓","6: 0.914 [0.908, 0.919] ✓",6
+independent (main),2021–2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+independent (main),2021–2022 → 2023,1.16 kΩ continuous,576,1.000,"0.834 [0.827, 0.841]","576: 0.834 [0.827, 0.841]",546
+independent (main),2021–2022 → 2023,36.7 kΩ start-up,6,0.966,"0.978 [0.975, 0.981] ✓","6: 0.978 [0.975, 0.981] ✓",6
+independent (main),2021–2022 → 2023,36.7 kΩ continuous,6,0.904,"0.838 [0.831, 0.845]",none,none
+independent (main),2022–2023 → 2024,1.16 kΩ continuous,576,0.959,"0.697 [0.688, 0.706]","576: 0.697 [0.688, 0.706]",480
+independent (main),2022–2023 → 2024,36.7 kΩ start-up,6,0.965,"0.914 [0.908, 0.919] ✓","6: 0.914 [0.908, 0.919] ✓",6
+independent (main),2022–2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+independent (main),2023 → 2024,1.16 kΩ continuous,546,0.901,"0.751 [0.743, 0.760]","540: 0.773 [0.765, 0.781]",480
+independent (main),2023 → 2024,36.7 kΩ start-up,6,0.978,"0.914 [0.908, 0.919] ✓","6: 0.914 [0.908, 0.919] ✓",6
+independent (main),2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+"independent, common months",2021–2023 → 2024,1.16 kΩ continuous,576,0.994,"0.779 [0.771, 0.788]","576: 0.779 [0.771, 0.788]",510
+"independent, common months",2021–2023 → 2024,36.7 kΩ start-up,6,0.984,"0.968 [0.964, 0.971] ✓","6: 0.968 [0.964, 0.971] ✓",6
+"independent, common months",2021–2023 → 2024,36.7 kΩ continuous,6,0.916,"0.822 [0.814, 0.829]","6: 0.822 [0.814, 0.829]",none
+"independent, common months",2021–2022 → 2023,1.16 kΩ continuous,576,1.000,"0.882 [0.876, 0.889]","576: 0.882 [0.876, 0.889]",564
+"independent, common months",2021–2022 → 2023,36.7 kΩ start-up,6,0.984,"0.986 [0.983, 0.988] ✓","6: 0.986 [0.983, 0.988] ✓",6
+"independent, common months",2021–2022 → 2023,36.7 kΩ continuous,6,0.931,"0.858 [0.851, 0.865]","6: 0.858 [0.851, 0.865]",none
+"independent, common months",2022–2023 → 2024,1.16 kΩ continuous,576,0.966,"0.779 [0.771, 0.788]","576: 0.779 [0.771, 0.788]",510
+"independent, common months",2022–2023 → 2024,36.7 kΩ start-up,6,0.975,"0.968 [0.964, 0.971] ✓","6: 0.968 [0.964, 0.971] ✓",6
+"independent, common months",2022–2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+"independent, common months",2023 → 2024,1.16 kΩ continuous,564,0.906,"0.800 [0.792, 0.808]","564: 0.800 [0.792, 0.808]",510
+"independent, common months",2023 → 2024,36.7 kΩ start-up,6,0.986,"0.968 [0.964, 0.971] ✓","6: 0.968 [0.964, 0.971] ✓",6
+"independent, common months",2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+shared (as earlier test),2021–2023 → 2024,1.16 kΩ continuous,576,0.995,"0.704 [0.695, 0.713]","576: 0.704 [0.695, 0.713]",474
+shared (as earlier test),2021–2023 → 2024,36.7 kΩ start-up,6,0.968,"0.914 [0.908, 0.919] ✓","6: 0.914 [0.908, 0.919] ✓",6
+shared (as earlier test),2021–2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+shared (as earlier test),2021–2022 → 2023,1.16 kΩ continuous,576,0.999,"0.807 [0.799, 0.814]","576: 0.807 [0.799, 0.814]",522
+shared (as earlier test),2021–2022 → 2023,36.7 kΩ start-up,6,0.964,"0.963 [0.959, 0.966] ✓","6: 0.963 [0.959, 0.966] ✓",6
+shared (as earlier test),2021–2022 → 2023,36.7 kΩ continuous,6,0.902,"0.837 [0.830, 0.844]",none,none
+shared (as earlier test),2022–2023 → 2024,1.16 kΩ continuous,576,0.959,"0.704 [0.695, 0.713]","576: 0.704 [0.695, 0.713]",474
+shared (as earlier test),2022–2023 → 2024,36.7 kΩ start-up,6,0.961,"0.914 [0.908, 0.919] ✓","6: 0.914 [0.908, 0.919] ✓",6
+shared (as earlier test),2022–2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+shared (as earlier test),2023 → 2024,1.16 kΩ continuous,522,0.906,"0.817 [0.809, 0.824]","522: 0.817 [0.809, 0.824]",474
+shared (as earlier test),2023 → 2024,36.7 kΩ start-up,6,0.963,"0.914 [0.908, 0.919] ✓","6: 0.914 [0.908, 0.919] ✓",6
+shared (as earlier test),2023 → 2024,36.7 kΩ continuous,none,–,–,none,none
+"independent, extended candidates 360–702 kWp (sensitivity)",2021–2023 → 2024,1.16 kΩ continuous,696,0.930,"0.544 [0.534, 0.554]","696: 0.544 [0.534, 0.554]",480
+"independent, extended candidates 360–702 kWp (sensitivity)",2021–2022 → 2023,1.16 kΩ continuous,696,0.984,"0.645 [0.635, 0.654]","696: 0.645 [0.635, 0.654]",546
+"independent, extended candidates 360–702 kWp (sensitivity)",2022–2023 → 2024,1.16 kΩ continuous,624,0.903,"0.619 [0.609, 0.628]","618: 0.627 [0.618, 0.637]",480
+"independent, extended candidates 360–702 kWp (sensitivity)",2023 → 2024,1.16 kΩ continuous,546,0.901,"0.751 [0.743, 0.760]","540: 0.773 [0.765, 0.781]",480

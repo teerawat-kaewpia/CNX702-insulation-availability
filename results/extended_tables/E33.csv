@@ -1,0 +1,10 @@
+Monitor,q,P_b* (kWp),Evaluated at (kWp),Pr(L ≤ 1%) [Wilson 95%],n = 100,250,500,"1,000"
+"1.16 kΩ, continuous",0.5,570,570,"0.716 [0.687, 0.743]",570,570,570,570
+"1.16 kΩ, continuous",0.9,480,480,"0.903 [0.883, 0.920]",480,480,480,480
+"1.16 kΩ, continuous",0.95,360,360,"0.999 [0.994, 1.000]",480,360,360,360
+"36.7 kΩ class, continuous",0.5,6,6,"0.739 [0.711, 0.765]",6,6,6,6
+"36.7 kΩ class, continuous",0.9,no feasible block size,6,"0.739 [0.711, 0.765]",no feasible block size,no feasible block size,no feasible block size,no feasible block size
+"36.7 kΩ class, continuous",0.95,no feasible block size,6,"0.739 [0.711, 0.765]",no feasible block size,no feasible block size,no feasible block size,no feasible block size
+"36.7 kΩ class, start-up check",0.5,6,6,"0.908 [0.888, 0.924]",6,6,6,6
+"36.7 kΩ class, start-up check",0.9,6,6,"0.908 [0.888, 0.924]",no feasible block size,no feasible block size,no feasible block size,6
+"36.7 kΩ class, start-up check",0.95,no feasible block size,6,"0.908 [0.888, 0.924]",no feasible block size,no feasible block size,no feasible block size,no feasible block size

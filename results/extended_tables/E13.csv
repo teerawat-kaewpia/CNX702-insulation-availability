@@ -1,0 +1,15 @@
+Data set,Content used,Benchmark,Limitations
+"Ketjoy, Mensin and Chamsa-ard (2022), PLOS ONE 17(9): e0274839, Supporting data S2",dry and wet insulation resistance of 14 thin-film modules (MΩ),"moisture activation ratio
+spread of wet conductance among units (Dirichlet α, HHI, effective number)","14 modules selected to span the dry-resistance range of 716 tested modules (not a random sample, the bootstrap cannot correct this)
+flooded plant
+one-off module tests, not inverter time series
+thin-film, not the CNX702 modules
+module scale, whereas α depends on the aggregation scale (α_unit = mα_m), so not a calibration of the 6 kWp units"
+"Linca et al. (2026), Two-Site Solar PV Inverter & Weather Dataset (Romania), v1.0.0, CC-BY-4.0","5-min inverter status and power (Huawei SUN2000, 50 kW, 2 sites)
+hourly Open-Meteo RH, GHI, cloud","duration of the morning start sequence and occurrence of the insulation-test status vs dawn RH memory
+cross-site transfer","no R_iso values
+temperate climate
+modelled humidity
+5-min snapshots catch the brief insulation test only by chance
+status exports not confirmed to contain every fault event
+local clock time with daylight saving"

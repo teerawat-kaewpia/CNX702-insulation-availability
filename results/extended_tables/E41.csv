@@ -1,0 +1,9 @@
+Model or rule,Validation,ROC AUC [95% CI],PR AUC,BSS vs climatology [95% CI],Calibration slope,Hit rate,False-alarm rate
+Monthly climatology,leave-one-year-out,0.61,–,0,–,–,–
+Evening R_iso + weather,leave-one-year-out,"0.62 [0.52, 0.71]",0.20,"-0.75 [-1.43, -0.31]",0.14,–,–
+Monthly climatology,rolling origin (365 d),0.63,–,0,–,–,–
+Evening R_iso,rolling origin (365 d),"0.84 [0.77, 0.88]",0.53,"+0.27 [+0.07, +0.41]",0.91,–,–
+Evening R_iso + weather,rolling origin (365 d),"0.80 [0.72, 0.87]",0.48,"+0.21 [-0.10, +0.38]",0.61,–,–
+Rule: evening R_iso < 92 kΩ,cut chosen on all data (exploratory),–,–,–,–,0.81,0.35
+Rule: evening R_iso < cut re-selected monthly,rolling origin (365 d),–,–,–,–,0.83,0.26
+Rule: 45 kΩ warning active at 19–21 h,fixed,–,–,–,–,0.76,0.25
