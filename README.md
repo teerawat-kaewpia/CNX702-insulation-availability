@@ -24,11 +24,12 @@ the Copernicus information or data it contains.
 | Cross-plant benchmarks (Section 4.11, Tables S25–S26) | `external_raw/` (included) | `python -I s17_download_benchmark.py --verify`, `python -I s17a_sanitize_benchmark.py`, `python s17_benchmark.py` |
 | Full reproduction | plant, station and ERA5 data | set the input directories, then `python run_all.py` |
 
-**Supplementary numbering.** Table and Note numbers in this README, in the code, in the result files and in `check_consistency.py`
-are working numbers (Tables S1–S34 with S12b, S13b–d, S15b–c; Notes S1–S11). The full supplement is numbered in citation order
-(Tables S1–S40, Notes S1–S11), and `results/supp_renumber.json` maps working to final numbers. Every one of these tables is in
-`results/extended_tables/` as Extended Table En (= full-build Table Sn, E41 = evening-warning skill, `index.csv` lists captions and
-notes). The submitted Supplementary Tables S1–S7 are selected rows of seven of them (`results/supp_reduce.json`).
+**Table numbering.** The paper cites Supplementary Tables S1–S7 and Extended Tables E1–E41. The Extended Tables are the complete
+tabulations, as CSV files in `results/extended_tables/` (`index.csv` lists captions and notes). Supplementary Tables S1–S7 are
+selected rows of E1, E18, E21, E24, E28, E36 and E41 (`results/supp_reduce.json`). Table and Note numbers elsewhere in this README,
+in the code, in the result files and in `check_consistency.py` are working numbers (Tables S1–S34 with S12b, S13b–d, S15b–c).
+`results/supp_renumber.json` maps each working table number to its Extended Table number (working → Sn = En). The methodological
+notes of the analysis are documented in the code and are not published as a separate supplement.
 
 `check_consistency.py` re-verifies the reported arithmetic from `results/*.json`; it does not re-run the models. The compliance
 probability of every candidate monitoring-block size is in `results/sizing_compliance_by_size.csv` (1,000 draws, all designs, conditions

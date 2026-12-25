@@ -1,5 +1,5 @@
 {
- "note": "Working numbers (used in the code, result files, check_consistency.py and response letters up to round 17) -> numbers in the submitted article and supplement.",
+ "note": "Working numbers (used in the code, result files and check_consistency.py) -> numbers of the complete supplementary tabulation. Table Sn here is Extended Table En in results/extended_tables/.",
  "Note": {
   "S1": 1,
   "S2": 2,
